@@ -1,0 +1,8 @@
+model,accuracy,time_seconds,status
+logistic_regression,0.8309,164.84,SUCCESS
+bernoulli_nb,0.8116,99.62,SUCCESS
+linear_svm,0.8276,108.38,SUCCESS
+decision_tree,0.1124,3.39,SUCCESS
+random_forest,0.377,3.23,SUCCESS
+adaboost,0.0094,47.45,SUCCESS
+mlp,0.8202,459.04,SUCCESS

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediXplain — Explainable Disease Prediction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #030A12;
+  --s1:       #071018;
+  --s2:       #0C1928;
+  --s3:       #112035;
+  --s4:       #162840;
+  --border:   rgba(48,120,220,.13);
+  --border-h: rgba(48,120,220,.32);
+  --blue:     #3A8EFD;
+  --teal:     #2FD6A4;
+  --gold:     #F5C842;
+  --red:      #FF5C5C;
+  --violet:   #8B7FFF;
+  --t1:       #E4EDF6;
+  --t2:       #8A97A8;
+  --t3:       #4A5668;
+  --ff-head:  'Syne', sans-serif;
+  --ff-body:  'Outfit', sans-serif;
+  --r-sm: 8px; --r-md: 14px; --r-lg: 20px;
+}
+
+html, body { height: 100%; overflow: hidden; }
+
+body {
+  font-family: var(--ff-body);
+  background: var(--bg);
+  color: var(--t1);
+  display: flex;
+  flex-direction: column;
+}
+
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 70vw 55vh at 10% 0%,  rgba(58,142,253,.06) 0%, transparent 65%),
+    radial-gradient(ellipse 50vw 45vh at 90% 100%, rgba(47,214,164,.05) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+/* ── TOPBAR ─────────────────────────────────────── */
+.topbar {
+  position: relative; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px; height: 56px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(3,10,18,.9);
+  backdrop-filter: blur(16px);
+  flex-shrink: 0;
+}
+
+.topbar-logo {
+  font-family: var(--ff-head);
+  font-size: 21px; font-weight: 800; letter-spacing: -.02em;
+  display: flex; align-items: center; gap: 10px;
+}
+
+.logo-icon {
+  width: 30px; height: 30px;
+  background: linear-gradient(135deg, var(--blue), var(--teal));
+  border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px;
+}
+
+.logo-text span { color: var(--teal); }
+
+.topbar-pills { display: flex; gap: 6px; align-items: center; }
+
+.pill {
+  font-size: 10.5px; font-weight: 600; letter-spacing: .07em;
+  padding: 3px 9px; border-radius: 999px; border: 1px solid;
+}
+.pill-blue   { color: var(--blue);   border-color: rgba(58,142,253,.3);  background: rgba(58,142,253,.08); }
+.pill-teal   { color: var(--teal);   border-color: rgba(47,214,164,.3);  background: rgba(47,214,164,.08); }
+.pill-violet { color: var(--violet); border-color: rgba(139,127,255,.3); background: rgba(139,127,255,.08); }
+.pill-gold   { color: var(--gold);   border-color: rgba(245,200,66,.3);  background: rgba(245,200,66,.08); }
+
+.topbar-stats { display: flex; align-items: center; gap: 18px; }
+.ts-item { text-align: right; }
+.ts-val  { font-family: var(--ff-head); font-size: 14px; font-weight: 700; color: var(--blue); line-height: 1; }
+.ts-key  { font-size: 9px; color: var(--t3); letter-spacing: .07em; text-transform: uppercase; }
+.ts-div  { width: 1px; height: 24px; background: var(--border); }
+
+/* ── SPLIT WORKSPACE ────────────────────────────── */
+.workspace {
+  position: relative; z-index: 5;
+  display: grid;
+  grid-template-columns: 52% 48%;
+  flex: 1; min-height: 0;
+}
+
+.panel { display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
+.panel-left  { border-right: 1px solid var(--border); }
+.panel-right { background: rgba(7,16,24,.5); }
+
+.panel-header {
+  flex-shrink: 0;
+  padding: 13px 22px 11px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(3,10,18,.4);
+}
+
+.panel-title {
+  font-family: var(--ff-head);
+  font-size: 10.5px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--t3);
+  display: flex; align-items: center; gap: 7px;
+}
+
+.title-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+}
+.dot-blue { background: var(--blue); box-shadow: 0 0 7px var(--blue); }
+.dot-teal { background: var(--teal); box-shadow: 0 0 7px var(--teal); }
+
+.panel-body { flex: 1; overflow-y: auto; padding: 16px 22px; min-height: 0; }
+.panel-body::-webkit-scrollbar { width: 3px; }
+.panel-body::-webkit-scrollbar-track { background: transparent; }
+.panel-body::-webkit-scrollbar-thumb { background: var(--s4); border-radius: 2px; }
+
+/* ── ALERTS ─────────────────────────────────────── */
+.alert {
+  display: flex; gap: 9px; align-items: flex-start;
+  border-radius: var(--r-md); padding: 10px 13px;
+  font-size: 12.5px; margin-bottom: 12px; border: 1px solid;
+}
+.alert-error { background: rgba(255,92,92,.07); border-color: rgba(255,92,92,.2); color: #ff9898; }
+.alert-info  { background: rgba(58,142,253,.07); border-color: rgba(58,142,253,.2); color: #80b4ff; }
+
+/* ── TOOLBAR ────────────────────────────────────── */
+.toolbar { display: flex; gap: 7px; margin-bottom: 13px; align-items: center; }
+
+.search-wrap { flex: 1; position: relative; }
+.search-wrap input {
+  width: 100%; padding: 9px 11px 9px 34px;
+  background: var(--s2); border: 1px solid var(--border);
+  border-radius: var(--r-md); color: var(--t1);
+  font-family: var(--ff-body); font-size: 13px; outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.search-wrap input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(58,142,253,.12); }
+.search-wrap input::placeholder { color: var(--t3); }
+.search-icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--t3); font-size: 14px; pointer-events: none; }
+
+.counter-badge {
+  font-family: var(--ff-head);
+  font-size: 11.5px; font-weight: 700;
+  padding: 5px 11px;
+  background: var(--s2); border: 1px solid var(--border);
+  border-radius: var(--r-md); color: var(--t2);
+  white-space: nowrap; transition: all .2s;
+}
+.counter-badge.has-items {
+  background: rgba(58,142,253,.1);
+  border-color: rgba(58,142,253,.3);
+  color: var(--blue);
+}
+
+/* ── SYMPTOM GRID ────────────────────────────────── */
+.symptom-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 5px; }
+
+.symptom-item input[type="checkbox"] { display: none; }
+
+.symptom-item label {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 11px;
+  background: var(--s1);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  cursor: pointer; font-size: 12.5px; color: var(--t2);
+  transition: all .15s; user-select: none; line-height: 1.3;
+}
+.symptom-item label:hover {
+  background: var(--s2); border-color: var(--border-h);
+  color: var(--t1); transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0,0,0,.3);
+}
+.symptom-item input:checked + label {
+  background: rgba(58,142,253,.1); border-color: rgba(58,142,253,.4); color: var(--t1);
+}
+
+.chk {
+  width: 14px; height: 14px; flex-shrink: 0;
+  border: 1.5px solid var(--t3); border-radius: 3px;
+  display: flex; align-items: center; justify-content: center;
+  transition: all .15s;
+}
+.symptom-item input:checked + label .chk {
+  background: var(--blue); border-color: var(--blue);
+  box-shadow: 0 0 7px rgba(58,142,253,.5);
+}
+.chk svg { opacity: 0; transition: opacity .15s; }
+.symptom-item input:checked + label .chk svg { opacity: 1; }
+
+/* ── CHIPS ──────────────────────────────────────── */
+.chips-area { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+.chips-label { font-size: 9.5px; color: var(--t3); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 7px; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.chip {
+  font-size: 11px; font-weight: 500; padding: 3px 9px;
+  background: rgba(47,214,164,.08); border: 1px solid rgba(47,214,164,.22);
+  color: var(--teal); border-radius: 999px;
+  animation: chipIn .18s ease both;
+}
+@keyframes chipIn { from { opacity:0; transform:scale(.85); } to { opacity:1; transform:scale(1); } }
+
+/* ── PANEL FOOTER ────────────────────────────────── */
+.panel-footer {
+  flex-shrink: 0; padding: 10px 22px;
+  border-top: 1px solid var(--border);
+  display: flex; gap: 8px; align-items: center;
+  background: rgba(3,10,18,.5);
+}
+
+.btn-predict {
+  flex: 1;
+  font-family: var(--ff-head); font-size: 13px; font-weight: 700; letter-spacing: .05em;
+  padding: 11px 18px; border: none; border-radius: var(--r-md);
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--blue), #5aafff);
+  color: #fff;
+  box-shadow: 0 0 22px rgba(58,142,253,.35), 0 4px 14px rgba(0,0,0,.4);
+  transition: all .2s; position: relative; overflow: hidden;
+}
+.btn-predict::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 40%, rgba(255,255,255,.1));
+}
+.btn-predict:hover { transform: translateY(-1px); box-shadow: 0 0 34px rgba(58,142,253,.55), 0 6px 20px rgba(0,0,0,.5); }
+.btn-predict:active { transform: translateY(0); }
+
+.btn-clear {
+  font-family: var(--ff-head); font-size: 11.5px; font-weight: 600;
+  padding: 11px 14px; border: 1px solid var(--border); border-radius: var(--r-md);
+  background: var(--s2); color: var(--t2); cursor: pointer;
+  transition: all .2s; letter-spacing: .04em; white-space: nowrap;
+}
+.btn-clear:hover { background: var(--s3); color: var(--t1); border-color: var(--border-h); }
+
+/* ── RIGHT PANEL: EMPTY STATE ────────────────────── */
+.empty-state {
+  height: 100%; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 12px; text-align: center; padding: 40px; color: var(--t3);
+}
+.empty-icon {
+  width: 68px; height: 68px; border-radius: 50%;
+  background: var(--s2); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; margin-bottom: 6px;
+}
+.empty-title { font-family: var(--ff-head); font-size: 15px; font-weight: 700; color: var(--t2); }
+.empty-sub   { font-size: 12.5px; line-height: 1.65; }
+
+/* ── PREDICTION HERO ────────────────────────────── */
+.pred-hero {
+  background: linear-gradient(135deg, rgba(58,142,253,.08), rgba(47,214,164,.05));
+  border: 1px solid rgba(58,142,253,.2);
+  border-radius: var(--r-lg); padding: 18px 20px;
+  position: relative; overflow: hidden; margin-bottom: 12px;
+}
+.pred-hero::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--blue), var(--teal));
+}
+.pred-eyebrow {
+  font-size: 9.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--teal); margin-bottom: 5px;
+  display: flex; align-items: center; gap: 5px;
+}
+.pred-eyebrow::before { content:'✦'; font-size:8px; }
+.pred-name {
+  font-family: var(--ff-head); font-size: 24px; font-weight: 800;
+  letter-spacing: -.02em; line-height: 1.1; margin-bottom: 16px;
+  background: linear-gradient(135deg, var(--teal), #60ebc0);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.conf-row {
+  display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;
+}
+.conf-label { font-size: 10px; color: var(--t3); letter-spacing: .07em; text-transform: uppercase; }
+.conf-val   { font-family: var(--ff-head); font-size: 20px; font-weight: 700; color: var(--t1); }
+.conf-track { height: 5px; background: var(--s3); border-radius: 999px; overflow: hidden; }
+.conf-fill  {
+  height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, var(--blue), var(--teal));
+  box-shadow: 0 0 10px rgba(58,142,253,.6);
+  transition: width 1.4s cubic-bezier(.25,.46,.45,.94);
+}
+
+/* ── DIFFERENTIAL ───────────────────────────────── */
+.section-label {
+  font-size: 9.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--t3); margin-bottom: 7px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
+}
+.diff-row {
+  display: flex; align-items: center; gap: 9px;
+  padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.03);
+}
+.diff-row:last-child { border-bottom: none; }
+.diff-rank { font-family: var(--ff-head); font-size: 10.5px; font-weight: 700; width: 20px; flex-shrink: 0; color: var(--t3); }
+.diff-rank.r1 { color: var(--gold); }
+.diff-name { flex: 1; font-size: 12.5px; color: var(--t1); line-height: 1.3; }
+.diff-bar-wrap { width: 64px; }
+.diff-bar { height: 3px; background: var(--s3); border-radius: 999px; overflow: hidden; }
+.diff-bar-fill { height: 100%; border-radius: 999px; background: var(--blue); opacity: .55; }
+.diff-row.r1 .diff-bar-fill { background: var(--teal); opacity: 1; }
+.diff-pct { font-size: 11.5px; font-weight: 500; color: var(--t2); width: 42px; text-align: right; }
+.result-section { margin-bottom: 14px; }
+
+/* ── LLM BOX ────────────────────────────────────── */
+.llm-box {
+  background: var(--s1); border: 1px solid rgba(139,127,255,.2);
+  border-radius: var(--r-md); padding: 14px 16px;
+}
+.box-hd {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 9.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+  margin-bottom: 9px;
+}
+.box-hd-icon {
+  width: 17px; height: 17px; border-radius: 4px;
+  display: flex; align-items: center; justify-content: center; font-size: 9px;
+}
+.hd-violet { color: var(--violet); }
+.hd-violet .box-hd-icon { background: rgba(139,127,255,.15); }
+.hd-teal   { color: var(--teal); }
+.hd-teal   .box-hd-icon { background: rgba(47,214,164,.12); }
+
+.box-text { font-size: 12.5px; line-height: 1.75; color: var(--t2); }
+
+/* ── RAG BOX ─────────────────────────────────────── */
+.rag-box {
+  background: var(--s1); border: 1px solid rgba(47,214,164,.12);
+  border-radius: var(--r-md); padding: 14px 16px;
+}
+
+/* ── RESPONSIVE ─────────────────────────────────── */
+@media (max-width: 860px) {
+  html, body { overflow: auto; height: auto; }
+  .workspace  { grid-template-columns: 1fr; height: auto; }
+  .panel      { overflow: visible; height: auto; }
+  .panel-body { overflow: visible; max-height: none; }
+  .panel-left { border-right: none; border-bottom: 1px solid var(--border); }
+  .symptom-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .topbar-stats { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-logo">
+    <div class="logo-icon">⚕</div>
+    <div class="logo-text">Medi<span>Xplain</span></div>
+  </div>
+  <div class="topbar-pills">
+    <span class="pill pill-blue">Logistic Regression</span>
+    <span class="pill pill-teal">RAG</span>
+    <span class="pill pill-violet">XAI</span>
+    {% if llm_enabled %}<span class="pill pill-gold">LLM Active</span>{% endif %}
+  </div>
+  <div class="topbar-stats">
+    <div class="ts-item"><div class="ts-val">{{ num_diseases }}</div><div class="ts-key">Diseases</div></div>
+    <div class="ts-div"></div>
+    <div class="ts-item"><div class="ts-val">{{ num_features }}</div><div class="ts-key">Symptoms</div></div>
+  </div>
+</div>
+
+<!-- WORKSPACE -->
+<div class="workspace">
+
+  <!-- LEFT: SYMPTOM SELECTOR -->
+  <div class="panel panel-left">
+    <div class="panel-header">
+      <div class="panel-title">
+        <span class="title-dot dot-blue"></span>
+        Symptom Selector
+      </div>
+    </div>
+
+    <div class="panel-body">
+      <form method="POST" id="predictionForm">
+
+        {% if error_message %}
+        <div class="alert alert-error">⚠&nbsp; {{ error_message }}</div>
+        {% endif %}
+        {% if llm_error %}
+        <div class="alert alert-info">ℹ&nbsp; {{ llm_error }}</div>
+        {% endif %}
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <span class="search-icon">⌕</span>
+            <input type="text" id="symptomSearch" placeholder="Search symptoms…" autocomplete="off">
+          </div>
+          <div class="counter-badge {% if selected_symptoms %}has-items{% endif %}" id="counterBadge">
+            {{ selected_symptoms|length }} selected
+          </div>
+        </div>
+
+        <div class="symptom-grid" id="symptomGrid">
+          {% for symptom in symptoms %}
+          <div class="symptom-item" data-name="{{ symptom.replace('_',' ')|lower }}">
+            <input type="checkbox" id="s{{ loop.index }}" name="symptoms" value="{{ symptom }}"
+              {% if symptom in selected_symptoms %}checked{% endif %}>
+            <label for="s{{ loop.index }}">
+              <span class="chk">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#fff" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" width="10" height="10">
+                  <polyline points="1.5,5 4,7.5 8.5,2.5"/>
+                </svg>
+              </span>
+              {{ symptom.replace("_"," ") }}
+            </label>
+          </div>
+          {% endfor %}
+        </div>
+
+        {% if selected_symptoms %}
+        <div class="chips-area">
+          <div class="chips-label">Selected · {{ selected_symptoms|length }}</div>
+          <div class="chip-list">
+            {% for s in selected_symptoms %}
+            <span class="chip">{{ s.replace("_"," ") }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+
+      </form>
+    </div>
+
+    <div class="panel-footer">
+      <button type="button" class="btn-clear" onclick="clearAll()">✕ Clear</button>
+      <button type="submit" form="predictionForm" class="btn-predict">
+        ⚡ &nbsp;Analyse &amp; Predict
+      </button>
+    </div>
+  </div>
+
+  <!-- RIGHT: RESULTS -->
+  <div class="panel panel-right">
+    <div class="panel-header">
+      <div class="panel-title">
+        <span class="title-dot dot-teal"></span>
+        Prediction Results
+      </div>
+      {% if prediction %}
+      <div style="font-size:10.5px;color:var(--t3);">{{ selected_symptoms|length }} symptoms analysed</div>
+      {% endif %}
+    </div>
+
+    <div class="panel-body">
+      {% if not prediction %}
+
+      <div class="empty-state">
+        <div class="empty-icon">🔬</div>
+        <div class="empty-title">No Prediction Yet</div>
+        <div class="empty-sub">Select at least 3 symptoms<br>from the left panel, then click<br><strong style="color:var(--blue)">Analyse &amp; Predict</strong>.</div>
+      </div>
+
+      {% else %}
+
+      <!-- Prediction Hero -->
+      <div class="pred-hero">
+        <div class="pred-eyebrow">Primary Diagnosis</div>
+        <div class="pred-name">{{ prediction }}</div>
+        {% if confidence is not none %}
+        <div class="conf-row">
+          <span class="conf-label">Confidence Score</span>
+          <span class="conf-val">{{ confidence }}%</span>
+        </div>
+        <div class="conf-track">
+          <div class="conf-fill" id="confFill" style="width:0%" data-target="{{ confidence }}"></div>
+        </div>
+        {% else %}
+        <div style="font-size:11px;color:var(--t3);margin-top:2px;">Confidence not available for this model.</div>
+        {% endif %}
+      </div>
+
+      <!-- Differential -->
+      <div class="result-section">
+        <div class="section-label">Differential · Top Predictions</div>
+        {% for item in top_predictions %}
+        <div class="diff-row {% if loop.first %}r1{% endif %}">
+          <span class="diff-rank {% if loop.first %}r1{% endif %}">#{{ loop.index }}</span>
+          <span class="diff-name">{{ item.disease }}</span>
+          <div class="diff-bar-wrap">
+            <div class="diff-bar">
+              <div class="diff-bar-fill" style="width:{% if item.confidence is not none %}{{ item.confidence }}{% else %}50{% endif %}%"></div>
+            </div>
+          </div>
+          <span class="diff-pct">{% if item.confidence is not none %}{{ item.confidence }}%{% else %}N/A{% endif %}</span>
+        </div>
+        {% endfor %}
+      </div>
+
+      <!-- LLM -->
+      {% if llm_explanation %}
+      <div class="result-section">
+        <div class="llm-box">
+          <div class="box-hd hd-violet">
+            <span class="box-hd-icon">✦</span> LLM Explanation
+          </div>
+          <div class="box-text">{{ llm_explanation }}</div>
+        </div>
+      </div>
+      {% endif %}
+
+      <!-- RAG -->
+      <div class="result-section">
+        <div class="rag-box">
+          <div class="box-hd hd-teal">
+            <span class="box-hd-icon">📚</span> RAG Knowledge Retrieval
+          </div>
+          <div class="box-text">{{ explanation }}</div>
+        </div>
+      </div>
+
+      {% endif %}
+    </div><!-- /panel-body -->
+  </div><!-- /panel-right -->
+
+</div><!-- /workspace -->
+
+<script>
+// Search filter
+const searchInput = document.getElementById('symptomSearch');
+document.querySelectorAll('.symptom-item').forEach(el => el._n = el.getAttribute('data-name'));
+searchInput.addEventListener('input', function() {
+  const q = this.value.toLowerCase().trim();
+  document.querySelectorAll('.symptom-item').forEach(el => {
+    el.style.display = (!q || el._n.includes(q)) ? '' : 'none';
+  });
+});
+
+// Live counter
+const badge = document.getElementById('counterBadge');
+function updateCounter() {
+  const n = document.querySelectorAll('input[name="symptoms"]:checked').length;
+  badge.textContent = n + ' selected';
+  badge.classList.toggle('has-items', n > 0);
+}
+document.querySelectorAll('input[name="symptoms"]').forEach(cb => cb.addEventListener('change', updateCounter));
+
+// Clear
+function clearAll() {
+  document.querySelectorAll('input[name="symptoms"]').forEach(cb => cb.checked = false);
+  updateCounter();
+}
+
+// Animate confidence bar
+document.addEventListener('DOMContentLoaded', () => {
+  const fill = document.getElementById('confFill');
+  if (fill) {
+    const t = fill.dataset.target;
+    requestAnimationFrame(() => setTimeout(() => fill.style.width = t + '%', 80));
+  }
+});
+</script>
+</body>
+</html>

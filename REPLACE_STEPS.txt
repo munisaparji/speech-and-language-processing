@@ -1,0 +1,18 @@
+REPLACE FILES ONLY - LLM UPGRADE
+
+1) Replace app/app.py with the file included here.
+2) Replace app/templates/index.html with the file included here.
+3) Add new file app/llm_explainer.py
+4) Install: pip install requests
+5) Add Windows environment variable:
+   GEMINI_API_KEY = your actual Gemini API key
+Optional:
+   GEMINI_MODEL = gemini-3-flash
+6) Restart terminal
+7) Run:
+   cd R:\final_slp\explainable_disease_prototype\cp_3fin\disease_prototype_final
+   venv\Scripts\activate
+   cd app
+   python app.py
+
+If GEMINI_API_KEY is missing, the app still works with normal RAG only.

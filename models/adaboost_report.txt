@@ -1,0 +1,733 @@
+                                                          precision    recall  f1-score   support
+
+                               abdominal aortic aneurysm       0.00      0.00      0.00         8
+                                        abdominal hernia       0.00      0.00      0.00        53
+                                         abscess of nose       0.00      0.00      0.00        30
+                                     abscess of the lung       0.00      0.00      0.00         1
+                                  abscess of the pharynx       0.00      0.00      0.00        33
+                                    acanthosis nigricans       0.00      0.00      0.00         2
+                                               acariasis       0.00      0.00      0.00         2
+                                               achalasia       0.00      0.00      0.00         5
+                                                    acne       0.00      0.00      0.00        61
+                                       actinic keratosis       0.00      0.00      0.00       162
+                                     acute bronchiolitis       0.00      0.00      0.00       241
+                                        acute bronchitis       0.00      0.00      0.00       243
+                                      acute bronchospasm       0.00      0.00      0.00       162
+                   acute fatty liver of pregnancy (aflp)       0.00      0.00      0.00         0
+                                          acute glaucoma       0.00      0.00      0.00        30
+                                     acute kidney injury       0.00      0.00      0.00       162
+                                      acute otitis media       0.00      0.00      0.00       107
+                                      acute pancreatitis       0.00      0.00      0.00       241
+              acute respiratory distress syndrome (ards)       0.00      0.00      0.00        60
+                                         acute sinusitis       0.00      0.00      0.00       166
+                                   acute stress reaction       0.00      0.00      0.00       160
+                     adhesive capsulitis of the shoulder       0.00      0.00      0.00         7
+                                     adjustment reaction       0.00      0.00      0.00        62
+                                         adrenal adenoma       0.00      0.00      0.00         2
+                                           alcohol abuse       0.00      0.00      0.00        63
+                                    alcohol intoxication       0.00      0.00      0.00        32
+                                      alcohol withdrawal       0.00      0.00      0.00       104
+                                 alcoholic liver disease       0.00      0.00      0.00        20
+                                                 allergy       0.00      0.00      0.00       161
+                                      allergy to animals       0.00      0.00      0.00         2
+                                                alopecia       0.00      0.00      0.00        35
+                                       alzheimer disease       0.00      0.00      0.00        34
+                                               amblyopia       0.00      0.00      0.00         3
+                                             amyloidosis       0.00      0.00      0.00         0
+                     amyotrophic lateral sclerosis (als)       0.00      0.00      0.00         3
+                                            anal fissure       0.00      0.00      0.00        28
+                                            anal fistula       0.00      0.00      0.00         2
+                                                  anemia       0.00      0.00      0.00        31
+                    anemia due to chronic kidney disease       0.00      0.00      0.00         7
+                                anemia due to malignancy       0.00      0.00      0.00         1
+                               anemia of chronic disease       0.00      0.00      0.00         2
+                                                  angina       0.00      0.00      0.00       165
+                                  ankylosing spondylitis       0.00      0.00      0.00        96
+                                                 anxiety       0.00      0.00      0.00       240
+                                    aortic valve disease       0.00      0.00      0.00        57
+                                                 aphakia       0.00      0.00      0.00         1
+                                          aphthous ulcer       0.00      0.00      0.00        27
+                                         aplastic anemia       0.00      0.00      0.00         6
+                                            appendicitis       0.00      0.00      0.00       162
+                                              arrhythmia       0.00      0.00      0.00        25
+                                    arthritis of the hip       0.00      0.00      0.00       242
+                                   ascending cholangitis       0.00      0.00      0.00         4
+                                       asperger syndrome       0.00      0.00      0.00        35
+                                                  asthma       0.00      0.00      0.00       163
+                                             astigmatism       0.00      0.00      0.00        31
+                                             atelectasis       0.00      0.00      0.00         7
+                                          athlete's foot       0.00      0.00      0.00        36
+                                          atonic bladder       0.00      0.00      0.00         4
+                                     atrial fibrillation       0.00      0.00      0.00        14
+                                          atrial flutter       0.00      0.00      0.00        27
+                                 atrophic skin condition       0.00      0.00      0.00        57
+                                      atrophic vaginitis       0.00      0.00      0.00        32
+                        atrophy of the corpus cavernosum       0.00      0.00      0.00         3
+         attention deficit hyperactivity disorder (adhd)       0.00      0.00      0.00        62
+                                                  autism       0.00      0.00      0.00        61
+                       autonomic nervous system disorder       0.00      0.00      0.00         4
+                                      avascular necrosis       0.00      0.00      0.00         1
+                                               balanitis       0.00      0.00      0.00        60
+                                              bell palsy       0.00      0.00      0.00       107
+                                      benign kidney cyst       0.00      0.00      0.00        18
+            benign paroxysmal positional vertical (bppv)       0.00      0.00      0.00        57
+                      benign prostatic hyperplasia (bph)       0.00      0.00      0.00       241
+                   benign vaginal discharge (leukorrhea)       0.00      0.00      0.00       105
+                                        bipolar disorder       0.00      0.00      0.00       107
+                                            birth trauma       0.00      0.00      0.00         1
+                                          bladder cancer       0.00      0.00      0.00        13
+                                        bladder disorder       0.00      0.00      0.00        61
+                                     bladder obstruction       0.00      0.00      0.00        31
+                                             blepharitis       0.00      0.00      0.00       160
+                                           blepharospasm       0.00      0.00      0.00         1
+                                             bone cancer       0.00      0.00      0.00         4
+                                           bone disorder       0.00      0.00      0.00        18
+                             bone spur of the calcaneous       0.00      0.00      0.00         3
+                                       brachial neuritis       0.00      0.00      0.00       165
+                                            brain cancer       0.00      0.00      0.00        28
+                                           breast cancer       0.00      0.00      0.00         1
+                                             breast cyst       0.00      0.00      0.00         2
+                             breast infection (mastitis)       0.00      0.00      0.00        62
+                                            broken tooth       0.00      0.00      0.00        16
+                                                  bunion       0.00      0.00      0.00         2
+                                                    burn       0.00      0.00      0.00         6
+                                                bursitis       0.00      0.00      0.00       242
+                                                  callus       0.00      0.00      0.00        64
+                               carbon monoxide poisoning       0.00      0.00      0.00         7
+                                          cardiac arrest       0.00      0.00      0.00        31
+                                          cardiomyopathy       0.00      0.00      0.00        31
+                                  carpal tunnel syndrome       0.00      0.00      0.00       164
+                                     cat scratch disease       0.00      0.00      0.00         0
+                                                cataract       0.00      0.00      0.00        97
+                                          celiac disease       0.00      0.00      0.00         9
+                          cellulitis or abscess of mouth       0.00      0.00      0.00        12
+                                 central atherosclerosis       0.00      0.00      0.00         2
+                central retinal artery or vein occlusion       0.00      0.00      0.00         7
+                                          cerebral edema       0.00      0.00      0.00         7
+                                          cerebral palsy       0.00      0.00      0.00         9
+                                         cervical cancer       0.00      0.00      0.00         6
+                                       cervical disorder       0.00      0.00      0.00         2
+                                              cervicitis       0.00      0.00      0.00        37
+                                               chalazion       0.00      0.00      0.00       105
+                                              chickenpox       0.00      0.00      0.00         7
+                                               chlamydia       0.00      0.00      0.00         9
+                                           cholecystitis       0.00      0.00      0.00       241
+                                     choledocholithiasis       0.00      0.00      0.00        58
+                                           cholesteatoma       0.00      0.00      0.00         1
+                           chondromalacia of the patella       0.00      0.00      0.00         7
+                                         chorioretinitis       0.00      0.00      0.00         4
+                                       chronic back pain       0.00      0.00      0.00       161
+                                    chronic constipation       0.00      0.00      0.00       165
+                                        chronic glaucoma       0.00      0.00      0.00       104
+chronic inflammatory demyelinating polyneuropathy (cidp)       0.00      0.00      0.00         1
+                                  chronic kidney disease       0.00      0.00      0.00         2
+                                       chronic knee pain       0.00      0.00      0.00        30
+            chronic obstructive pulmonary disease (copd)       0.00      0.00      0.00       162
+                                    chronic otitis media       0.00      0.00      0.00       104
+                                   chronic pain disorder       0.00      0.00      0.00       106
+                                    chronic pancreatitis       0.00      0.00      0.00        30
+                                 chronic rheumatic fever       0.00      0.00      0.00        15
+                                       chronic sinusitis       0.00      0.00      0.00       101
+                                               cirrhosis       0.00      0.00      0.00        33
+                         coagulation (bleeding) disorder       0.00      0.00      0.00         5
+                                               cold sore       0.00      0.00      0.00        16
+                                           colonic polyp       0.00      0.00      0.00        34
+                                       colorectal cancer       0.00      0.00      0.00         3
+                                             common cold       0.00      0.00      0.00       163
+                          complex regional pain syndrome       0.00      0.00      0.00       244
+                                              concussion       0.00      0.00      0.00       238
+                                        conduct disorder       0.00      0.00      0.00       103
+                                 conductive hearing loss       0.00      0.00      0.00        97
+                                 congenital heart defect       0.00      0.00      0.00         2
+                        congenital malformation syndrome       0.00      0.00      0.00         1
+                                          conjunctivitis       0.00      0.00      0.00       165
+                           conjunctivitis due to allergy       0.00      0.00      0.00       243
+                          conjunctivitis due to bacteria       0.00      0.00      0.00         9
+                             conjunctivitis due to virus       0.00      0.00      0.00       104
+                              connective tissue disorder       0.00      0.00      0.00         0
+                                      contact dermatitis       0.00      0.00      0.00       165
+                                     conversion disorder       0.00      0.00      0.00         1
+                                        cornea infection       0.00      0.00      0.00       163
+                                        corneal abrasion       0.00      0.00      0.00        61
+                                        corneal disorder       0.00      0.00      0.00       105
+                                coronary atherosclerosis       0.00      0.00      0.00        20
+                                     cranial nerve palsy       0.00      0.00      0.00        34
+                                           crohn disease       0.00      0.00      0.00        55
+                                                   croup       0.00      0.00      0.00       161
+                                         crushing injury       0.00      0.00      0.00         7
+                                          cryptorchidism       0.00      0.00      0.00         1
+                                        cushing syndrome       0.00      0.00      0.00         0
+                                      cyst of the eyelid       0.00      0.00      0.00         1
+                                         cystic fibrosis       0.00      0.00      0.00         2
+                                           cysticercosis       0.00      0.00      0.00         2
+                                                cystitis       0.00      0.00      0.00       244
+                                     de quervain disease       0.00      0.00      0.00        12
+                                         decubitus ulcer       0.00      0.00      0.00         2
+                              deep vein thrombosis (dvt)       0.00      0.00      0.00        18
+                               degenerative disc disease       0.00      0.00      0.00       162
+                                                delirium       0.00      0.00      0.00        92
+                                                dementia       0.00      0.00      0.00        35
+                                           dental caries       0.29      0.49      0.37       237
+                                              depression       0.00      0.00      0.00       166
+                          dermatitis due to sun exposure       0.00      0.00      0.00        59
+                                developmental disability       0.00      0.00      0.00       165
+                                   deviated nasal septum       0.00      0.00      0.00        98
+                                      diabetes insipidus       0.00      0.00      0.00         0
+                                   diabetic ketoacidosis       0.00      0.00      0.00       105
+                          diabetic peripheral neuropathy       0.00      0.00      0.00        59
+                                    diabetic retinopathy       0.00      0.00      0.00        59
+                                             diaper rash       0.00      0.00      0.00       162
+                                dislocation of the ankle       0.00      0.00      0.00         2
+                                dislocation of the elbow       0.00      0.00      0.00        13
+                               dislocation of the finger       0.00      0.00      0.00         3
+                                 dislocation of the foot       0.00      0.00      0.00         1
+                                  dislocation of the hip       0.00      0.00      0.00         1
+                                 dislocation of the knee       0.00      0.00      0.00         1
+                              dislocation of the patella       0.00      0.00      0.00         0
+                             dislocation of the shoulder       0.00      0.00      0.00         8
+                             dislocation of the vertebra       0.00      0.00      0.00         2
+                                dislocation of the wrist       0.00      0.00      0.00         2
+                                   dissociative disorder       0.00      0.00      0.00         5
+                                          diverticulitis       0.00      0.00      0.00       243
+                                          diverticulosis       0.00      0.00      0.00       104
+                                           down syndrome       0.00      0.00      0.00         8
+                                              drug abuse       0.00      0.00      0.00        94
+                               drug abuse (barbiturates)       0.00      0.00      0.00         7
+                                    drug abuse (cocaine)       0.00      0.00      0.00        43
+                            drug abuse (methamphetamine)       0.00      0.00      0.00        31
+                                    drug abuse (opioids)       0.00      0.00      0.00        97
+                        drug poisoning due to medication       0.00      0.00      0.00        19
+                                           drug reaction       0.00      0.00      0.00       162
+                                         drug withdrawal       0.00      0.00      0.00        19
+                                dry eye of unknown cause       0.00      0.00      0.00       157
+                                        dumping syndrome       0.00      0.00      0.00         1
+                                             dyshidrosis       0.00      0.00      0.00         5
+                                      dysthymic disorder       0.00      0.00      0.00        63
+                                         ear drum damage       0.00      0.00      0.00       164
+                                       ear wax impaction       0.00      0.00      0.00       106
+                                         eating disorder       0.00      0.00      0.00        60
+                                       ectopic pregnancy       0.00      0.00      0.00        35
+                                               ectropion       0.00      0.00      0.00         3
+                                                  eczema       0.00      0.00      0.00       241
+                                         edward syndrome       0.00      0.00      0.00         0
+                                               emphysema       0.00      0.00      0.00         1
+                                                 empyema       0.00      0.00      0.00         1
+                                            encephalitis       0.00      0.00      0.00         5
+                                            endocarditis       0.00      0.00      0.00         7
+                                      endometrial cancer       0.00      0.00      0.00         5
+                                 endometrial hyperplasia       0.00      0.00      0.00         3
+                                           endometriosis       0.00      0.00      0.00        53
+                                         endophthalmitis       0.00      0.00      0.00         7
+                 envenomation from spider or animal bite       0.00      0.00      0.00        60
+                                              ependymoma       0.00      0.00      0.00         1
+                                            epididymitis       0.00      0.00      0.00        64
+                                     epidural hemorrhage       0.00      0.00      0.00         0
+                                                epilepsy       0.00      0.00      0.00        11
+                                    erectile dysfunction       0.00      0.00      0.00        96
+                                     erythema multiforme       0.00      0.00      0.00         3
+                                       esophageal cancer       0.00      0.00      0.00         4
+                                             esophagitis       0.00      0.00      0.00       243
+                                        essential tremor       0.00      0.00      0.00        15
+              eustachian tube dysfunction (ear disorder)       0.00      0.00      0.00       162
+                          extrapyramidal effect of drugs       0.00      0.00      0.00         6
+                                  eye alignment disorder       0.00      0.00      0.00        58
+                                     factitious disorder       0.00      0.00      0.00         1
+                              female genitalia infection       0.00      0.00      0.00        16
+                     female infertility of unknown cause       0.00      0.00      0.00         3
+                                  fetal alcohol syndrome       0.00      0.00      0.00         1
+                                            fibroadenoma       0.00      0.00      0.00         8
+                              fibrocystic breast disease       0.00      0.00      0.00         1
+                                            fibromyalgia       0.00      0.00      0.00       101
+                                               flat feet       0.00      0.00      0.00         3
+                                                floaters       0.00      0.00      0.00         3
+                                                     flu       0.00      0.00      0.00       104
+                                          fluid overload       0.00      0.00      0.00        34
+                                       folate deficiency       0.00      0.00      0.00         3
+                                            food allergy       0.00      0.00      0.00        57
+                                 foreign body in the ear       0.00      0.00      0.00         4
+                                 foreign body in the eye       0.00      0.00      0.00        31
+              foreign body in the gastrointestinal tract       0.00      0.00      0.00         9
+                              foreign body in the throat       0.00      0.00      0.00        14
+                              foreign body in the vagina       0.00      0.00      0.00         1
+                                   fracture of the ankle       0.00      0.00      0.00         7
+                                     fracture of the arm       0.00      0.00      0.00        78
+                            fracture of the facial bones       0.00      0.00      0.00        58
+                                  fracture of the finger       0.00      0.00      0.00         2
+                                    fracture of the foot       0.00      0.00      0.00         3
+                                    fracture of the hand       0.00      0.00      0.00        20
+                                     fracture of the jaw       0.00      0.00      0.00         7
+                                     fracture of the leg       0.00      0.00      0.00       106
+                                    fracture of the neck       0.00      0.00      0.00         5
+                                 fracture of the patella       0.00      0.00      0.00         6
+                                  fracture of the pelvis       0.00      0.00      0.00        17
+                                     fracture of the rib       0.00      0.00      0.00       158
+                                fracture of the shoulder       0.00      0.00      0.00        17
+                                   fracture of the skull       0.00      0.00      0.00         3
+                                fracture of the vertebra       0.00      0.00      0.00        31
+                                        friedrich ataxia       0.00      0.00      0.00         0
+                                               frostbite       0.00      0.00      0.00         1
+                            fungal infection of the hair       0.00      0.00      0.00       243
+                            fungal infection of the skin       0.00      0.00      0.00       107
+                           galactorrhea of unknown cause       0.00      0.00      0.00         2
+                                               gallstone       0.00      0.00      0.00       162
+                                           ganglion cyst       0.00      0.00      0.00       106
+                                               gastritis       0.00      0.00      0.00       105
+                                    gastroduodenal ulcer       0.00      0.00      0.00       105
+                  gastroesophageal reflux disease (gerd)       0.00      0.00      0.00        60
+                             gastrointestinal hemorrhage       0.00      0.00      0.00       243
+                                           gastroparesis       0.00      0.00      0.00        15
+                                          genital herpes       0.00      0.00      0.00        16
+                                    gestational diabetes       0.00      0.00      0.00         3
+                                                glaucoma       0.00      0.00      0.00        63
+                               glucocorticoid deficiency       0.00      0.00      0.00         1
+                                                  goiter       0.00      0.00      0.00         4
+                                               gonorrhea       0.00      0.00      0.00         8
+                                                    gout       0.00      0.00      0.00       242
+                                     granuloma inguinale       0.00      0.00      0.00         0
+                                          graves disease       0.00      0.00      0.00        18
+                                 guillain barre syndrome       0.00      0.00      0.00         3
+                                             gum disease       0.00      0.00      0.00       161
+                                            gynecomastia       0.00      0.00      0.00        13
+                                              hammer toe       0.00      0.00      0.00         2
+                                    head and neck cancer       0.00      0.00      0.00        33
+                                             head injury       0.00      0.00      0.00        26
+                          headache after lumbar puncture       0.00      0.00      0.00        15
+                                            heart attack       0.00      0.00      0.00       162
+                                             heart block       0.00      0.00      0.00        95
+                                         heart contusion       0.00      0.00      0.00         0
+                                           heart failure       0.00      0.00      0.00       163
+                                         heat exhaustion       0.00      0.00      0.00        28
+                                              hemangioma       0.00      0.00      0.00       103
+                                            hemarthrosis       0.00      0.00      0.00         1
+                                                hematoma       0.00      0.00      0.00         3
+                                              hemiplegia       0.00      0.00      0.00        62
+                                         hemochromatosis       0.00      0.00      0.00         1
+                                        hemolytic anemia       0.00      0.00      0.00         2
+                                              hemophilia       0.00      0.00      0.00         2
+                                             hemorrhoids       0.00      0.00      0.00       164
+                                  hepatic encephalopathy       0.00      0.00      0.00         4
+                                hepatitis due to a toxin       0.00      0.00      0.00        33
+                                          herniated disk       0.00      0.00      0.00       166
+                                              herpangina       0.00      0.00      0.00        60
+                                           hiatal hernia       0.00      0.00      0.00       163
+                                hidradenitis suppurativa       0.00      0.00      0.00         7
+                                    hirschsprung disease       0.00      0.00      0.00         1
+                                               hirsutism       0.00      0.00      0.00         1
+                                          histoplasmosis       0.00      0.00      0.00         0
+                                        hormone disorder       0.00      0.00      0.00         2
+                                                     hpv       0.00      0.00      0.00         1
+                                       hydatidiform mole       0.00      0.00      0.00         4
+                               hydrocele of the testicle       0.00      0.00      0.00        28
+                                           hydrocephalus       0.00      0.00      0.00        14
+                                          hydronephrosis       0.00      0.00      0.00        33
+                                           hypercalcemia       0.00      0.00      0.00         1
+                                    hypercholesterolemia       0.00      0.00      0.00         2
+                                  hyperemesis gravidarum       0.00      0.00      0.00       163
+                                           hyperhidrosis       0.00      0.00      0.00         2
+                                            hyperkalemia       0.00      0.00      0.00       101
+                                          hyperlipidemia       0.00      0.00      0.00         0
+                                           hypernatremia       0.00      0.00      0.00         4
+                                               hyperopia       0.00      0.00      0.00         7
+                         hyperosmotic hyperketotic state       0.00      0.00      0.00         1
+                               hypertension of pregnancy       0.00      0.00      0.00         7
+                              hypertensive heart disease       0.00      0.00      0.00       161
+          hypertrophic obstructive cardiomyopathy (hocm)       0.00      0.00      0.00         1
+                                            hypocalcemia       0.00      0.00      0.00         3
+                                            hypoglycemia       0.00      0.00      0.00       243
+                                             hypokalemia       0.00      0.00      0.00        77
+                                            hyponatremia       0.00      0.00      0.00        62
+                                             hypothermia       0.00      0.00      0.00         1
+                                          hypothyroidism       0.00      0.00      0.00         7
+                                             hypovolemia       0.00      0.00      0.00        57
+                      idiopathic absence of menstruation       0.00      0.00      0.00        58
+                       idiopathic excessive menstruation       0.00      0.00      0.00       166
+                      idiopathic infrequent menstruation       0.00      0.00      0.00         2
+                    idiopathic irregular menstrual cycle       0.00      0.00      0.00       163
+                        idiopathic nonmenstrual bleeding       0.00      0.00      0.00         5
+                         idiopathic painful menstruation       0.00      0.00      0.00       161
+                                                   ileus       0.00      0.00      0.00        58
+                                                impetigo       0.00      0.00      0.00       105
+                                impulse control disorder       0.00      0.00      0.00        33
+                                             indigestion       0.00      0.00      0.00        58
+                                        induced abortion       0.00      0.00      0.00        31
+                                 infection of open wound       0.00      0.00      0.00         1
+                              infectious gastroenteritis       0.00      0.00      0.00       243
+                                        ingrown toe nail       0.00      0.00      0.00        94
+                                         inguinal hernia       0.00      0.00      0.00        75
+                                     injury of the ankle       0.00      0.00      0.00        26
+                                injury to internal organ       0.00      0.00      0.00         7
+                                   injury to the abdomen       0.00      0.00      0.00         3
+                                       injury to the arm       0.00      0.00      0.00       242
+                                      injury to the face       0.00      0.00      0.00        56
+                                    injury to the finger       0.00      0.00      0.00         1
+                                      injury to the hand       0.00      0.00      0.00        14
+                                       injury to the hip       0.00      0.00      0.00         2
+                                      injury to the knee       0.00      0.00      0.00         4
+                                       injury to the leg       0.00      0.00      0.00       241
+                                  injury to the shoulder       0.00      0.00      0.00        63
+                               injury to the spinal cord       0.00      0.00      0.00         2
+                                     injury to the trunk       0.00      0.00      0.00       161
+                                             insect bite       0.00      0.00      0.00       103
+                               interstitial lung disease       0.00      0.00      0.00        67
+                             intertrigo (skin condition)       0.00      0.00      0.00         8
+                                       intestinal cancer       0.00      0.00      0.00         3
+                                      intestinal disease       0.00      0.00      0.00        37
+                                intestinal malabsorption       0.00      0.00      0.00        13
+                                  intestinal obstruction       0.00      0.00      0.00        58
+                                intracerebral hemorrhage       0.00      0.00      0.00        93
+                                    intracranial abscess       0.00      0.00      0.00         1
+                                 intracranial hemorrhage       0.00      0.00      0.00        30
+                                         intussusception       0.00      0.00      0.00         1
+                                           iridocyclitis       0.00      0.00      0.00        60
+                                  iron deficiency anemia       0.00      0.00      0.00       106
+                                irritable bowel syndrome       0.00      0.00      0.00        65
+                                   ischemia of the bowel       0.00      0.00      0.00        19
+                                  ischemic heart disease       0.00      0.00      0.00       159
+                                itching of unknown cause       0.00      0.00      0.00        62
+                                            jaw disorder       0.00      0.00      0.00        34
+                                          joint effusion       0.00      0.00      0.00        58
+                           juvenile rheumatoid arthritis       0.00      0.00      0.00         3
+                                           kidney cancer       0.00      0.00      0.00         5
+         kidney disease due to longstanding hypertension       0.00      0.00      0.00         1
+                                          kidney failure       0.00      0.00      0.00        32
+                                            kidney stone       0.00      0.00      0.00       158
+                          knee ligament or meniscus tear       0.00      0.00      0.00        13
+                                           labyrinthitis       0.00      0.00      0.00       101
+                                     lactose intolerance       0.00      0.00      0.00         8
+                                              laryngitis       0.00      0.00      0.00       104
+                    lateral epicondylitis (tennis elbow)       0.00      0.00      0.00        35
+                                                leukemia       0.00      0.00      0.00         1
+                                      lewy body dementia       0.00      0.00      0.00         5
+                                                    lice       0.00      0.00      0.00         3
+                                          lichen simplex       0.00      0.00      0.00         4
+                                                  lipoma       0.00      0.00      0.00       103
+                                            liver cancer       0.00      0.00      0.00         4
+                                           liver disease       0.00      0.00      0.00       242
+                                                 lumbago       0.00      0.00      0.00        14
+                                             lung cancer       0.00      0.00      0.00         9
+                                          lung contusion       0.00      0.00      0.00         1
+                                            lyme disease       0.00      0.00      0.00        17
+                                           lymphadenitis       0.00      0.00      0.00        58
+                                              lymphedema       0.00      0.00      0.00        63
+                                lymphogranuloma venereum       0.00      0.00      0.00         1
+                                                lymphoma       0.00      0.00      0.00         8
+                                    macular degeneration       0.00      0.00      0.00       163
+                                    magnesium deficiency       0.00      0.00      0.00         1
+                                                 malaria       0.00      0.00      0.00         1
+                                male genitalia infection       0.00      0.00      0.00         8
+                                  malignant hypertension       0.00      0.00      0.00        17
+                                         marijuana abuse       0.01      1.00      0.01       242
+                                              mastectomy       0.00      0.00      0.00         1
+                                             mastoiditis       0.00      0.00      0.00         9
+                                                melanoma       0.00      0.00      0.00        31
+                                         meniere disease       0.00      0.00      0.00        32
+                                              meningioma       0.00      0.00      0.00         1
+                                              meningitis       0.00      0.00      0.00        32
+                                               menopause       0.00      0.00      0.00         6
+                                      metabolic disorder       0.00      0.00      0.00         2
+                                       metastatic cancer       0.00      0.00      0.00         4
+                                                migraine       0.00      0.00      0.00        41
+                                         missed abortion       0.00      0.00      0.00        52
+                                    mitral valve disease       0.00      0.00      0.00        61
+                                           mittelschmerz       0.00      0.00      0.00         6
+                                   molluscum contagiosum       0.00      0.00      0.00        63
+                                            mononeuritis       0.00      0.00      0.00       106
+                                           mononucleosis       0.00      0.00      0.00        32
+                                        moyamoya disease       0.00      0.00      0.00         0
+                                               mucositis       0.00      0.00      0.00        31
+                                        multiple myeloma       0.00      0.00      0.00         4
+                                      multiple sclerosis       0.00      0.00      0.00       165
+                                                   mumps       0.00      0.00      0.00         2
+                                            muscle spasm       0.00      0.00      0.00       104
+                                      muscular dystrophy       0.00      0.00      0.00         2
+                                       myasthenia gravis       0.00      0.00      0.00        10
+                                myelodysplastic syndrome       0.00      0.00      0.00         0
+                                               myoclonus       0.00      0.00      0.00         1
+                                                  myopia       0.00      0.00      0.00        58
+                                                myositis       0.00      0.00      0.00         8
+                                              narcolepsy       0.00      0.00      0.00        16
+                                             nasal polyp       0.00      0.00      0.00        33
+                                   necrotizing fasciitis       0.00      0.00      0.00         0
+                                       neonatal jaundice       0.00      0.00      0.00         3
+                     nerve impingement near the shoulder       0.00      0.00      0.00        32
+                                               neuralgia       0.00      0.00      0.00       106
+                                       neurofibromatosis       0.00      0.00      0.00         2
+                                 neuropathy due to drugs       0.00      0.00      0.00         2
+                                                neurosis       0.00      0.00      0.00       160
+                       nonalcoholic liver disease (nash)       0.00      0.00      0.00         4
+                           noninfectious gastroenteritis       0.00      0.00      0.00       241
+                           normal pressure hydrocephalus       0.00      0.00      0.00         1
+                                           nose disorder       0.00      0.00      0.00       244
+                                                 obesity       0.00      0.00      0.00         0
+                     obsessive compulsive disorder (ocd)       0.00      0.00      0.00        57
+                           obstructive sleep apnea (osa)       0.00      0.00      0.00       239
+                                           onychomycosis       0.00      0.00      0.00        62
+                       open wound from surgical incision       0.00      0.00      0.00         1
+                               open wound of the abdomen       0.00      0.00      0.00         0
+                                   open wound of the arm       0.00      0.00      0.00         1
+                                  open wound of the back       0.00      0.00      0.00         1
+                                   open wound of the ear       0.00      0.00      0.00         3
+                                   open wound of the eye       0.00      0.00      0.00         3
+                                open wound of the finger       0.00      0.00      0.00         1
+                                  open wound of the foot       0.00      0.00      0.00         5
+                                  open wound of the hand       0.00      0.00      0.00         1
+                                   open wound of the lip       0.00      0.00      0.00         2
+                                 open wound of the mouth       0.00      0.00      0.00         6
+                                  open wound of the neck       0.00      0.00      0.00         3
+                                  open wound of the nose       0.00      0.00      0.00         2
+                              open wound of the shoulder       0.00      0.00      0.00         0
+                                   oppositional disorder       0.00      0.00      0.00        78
+                                          optic neuritis       0.00      0.00      0.00         1
+                                        oral leukoplakia       0.00      0.00      0.00         0
+                                     oral mucosal lesion       0.00      0.00      0.00        98
+                           oral thrush (yeast infection)       0.00      0.00      0.00       106
+                                      orbital cellulitis       0.00      0.00      0.00        16
+                                 orthostatic hypotension       0.00      0.00      0.00        29
+                                          osteoarthritis       0.00      0.00      0.00       159
+                                          osteochondroma       0.00      0.00      0.00        16
+                                         osteochondrosis       0.00      0.00      0.00         8
+                                           osteomyelitis       0.00      0.00      0.00        15
+                                            osteoporosis       0.00      0.00      0.00        54
+                          otitis externa (swimmer's ear)       0.00      0.00      0.00       162
+                                            otitis media       0.00      0.00      0.00       161
+                                            otosclerosis       0.00      0.00      0.00         1
+                                          ovarian cancer       0.00      0.00      0.00         2
+                                            ovarian cyst       0.00      0.00      0.00        59
+                                         ovarian torsion       0.00      0.00      0.00         7
+                                   overflow incontinence       0.00      0.00      0.00        16
+                                 pain after an operation       0.00      0.00      0.00       161
+                        pain disorder affecting the neck       0.00      0.00      0.00        53
+                                       pancreatic cancer       0.00      0.00      0.00        17
+                                            panic attack       0.00      0.00      0.00        13
+                                          panic disorder       0.00      0.00      0.00       162
+                                       parasitic disease       0.00      0.00      0.00         5
+                                     parathyroid adenoma       0.00      0.00      0.00         2
+                                       parkinson disease       0.00      0.00      0.00        63
+                                              paronychia       0.00      0.00      0.00        55
+                 paroxysmal supraventricular tachycardia       0.00      0.00      0.00        52
+                      paroxysmal ventricular tachycardia       0.00      0.00      0.00       103
+                                          pelvic fistula       0.00      0.00      0.00         0
+                             pelvic inflammatory disease       0.00      0.00      0.00       161
+                                   pelvic organ prolapse       0.00      0.00      0.00        58
+                                               pemphigus       0.00      0.00      0.00         0
+                                            pericarditis       0.00      0.00      0.00         8
+                             peripheral arterial disease       0.00      0.00      0.00        20
+                            peripheral arterial embolism       0.00      0.00      0.00         9
+                               peripheral nerve disorder       0.00      0.00      0.00       243
+                                    perirectal infection       0.00      0.00      0.00         8
+                                             peritonitis       0.00      0.00      0.00        36
+                                   peritonsillar abscess       0.00      0.00      0.00        17
+                    persistent vomiting of unknown cause       0.00      0.00      0.00        17
+                                    personality disorder       0.00      0.00      0.00       163
+                                        peyronie disease       0.00      0.00      0.00         2
+                                             pharyngitis       0.00      0.00      0.00         2
+                                                phimosis       0.00      0.00      0.00         7
+                                          pilonidal cyst       0.00      0.00      0.00        34
+                                              pinguecula       0.00      0.00      0.00         1
+                                       pinworm infection       0.00      0.00      0.00         7
+                                       pituitary adenoma       0.00      0.00      0.00         2
+                                      pituitary disorder       0.00      0.00      0.00         2
+                                        pityriasis rosea       0.00      0.00      0.00         8
+                                         placenta previa       0.00      0.00      0.00         1
+                                     placental abruption       0.00      0.00      0.00         1
+                                       plantar fasciitis       0.00      0.00      0.00        17
+                                        pleural effusion       0.00      0.00      0.00        96
+                                          pneumoconiosis       0.00      0.00      0.00         1
+                                               pneumonia       0.00      0.00      0.00       243
+                                            pneumothorax       0.00      0.00      0.00        31
+                             poisoning due to analgesics       0.00      0.00      0.00         7
+                        poisoning due to anticonvulsants       0.00      0.00      0.00         2
+                        poisoning due to antidepressants       0.00      0.00      0.00         2
+                      poisoning due to antihypertensives       0.00      0.00      0.00         1
+                    poisoning due to antimicrobial drugs       0.00      0.00      0.00         7
+                         poisoning due to antipsychotics       0.00      0.00      0.00         0
+                        poisoning due to ethylene glycol       0.00      0.00      0.00         1
+                                    poisoning due to gas       0.00      0.00      0.00        14
+                                poisoning due to opioids       0.00      0.00      0.00         1
+                              poisoning due to sedatives       0.00      0.00      0.00         9
+                               polycystic kidney disease       0.00      0.00      0.00        24
+                      polycystic ovarian syndrome (pcos)       0.00      0.00      0.00        30
+                                       polycythemia vera       0.00      0.00      0.00         3
+                                  polymyalgia rheumatica       0.00      0.00      0.00         9
+                   post-traumatic stress disorder (ptsd)       0.00      0.00      0.00        98
+                                 postoperative infection       0.00      0.00      0.00         8
+                                   postpartum depression       0.00      0.00      0.00        61
+                                            preeclampsia       0.00      0.00      0.00        41
+                                               pregnancy       0.00      0.00      0.00         3
+                    premature atrial contractions (pacs)       0.00      0.00      0.00        16
+                               premature ovarian failure       0.00      0.00      0.00         3
+                  premature rupture of amniotic membrane       0.00      0.00      0.00         0
+               premature ventricular contractions (pvcs)       0.00      0.00      0.00        32
+                           premenstrual tension syndrome       0.00      0.00      0.00         8
+                                            presbyacusis       0.00      0.00      0.00         5
+                                              presbyopia       0.00      0.00      0.00        14
+                                                priapism       0.00      0.00      0.00         1
+                                primary immunodeficiency       0.00      0.00      0.00         3
+                                        primary insomnia       0.00      0.00      0.00        15
+                                  primary kidney disease       0.00      0.00      0.00         3
+                                problem during pregnancy       0.00      0.00      0.00       164
+                                         prostate cancer       0.00      0.00      0.00        21
+                                             prostatitis       0.00      0.00      0.00       102
+                                      protein deficiency       0.00      0.00      0.00         3
+                                pseudohypoparathyroidism       0.00      0.00      0.00         1
+                                     pseudotumor cerebri       0.00      0.00      0.00         3
+                                               psoriasis       0.00      0.00      0.00       165
+                                   psychosexual disorder       0.00      0.00      0.00        17
+                                      psychotic disorder       0.00      0.00      0.00       160
+                                               pterygium       0.00      0.00      0.00        15
+                                    pulmonary congestion       0.00      0.00      0.00        61
+                                      pulmonary embolism       0.00      0.00      0.00       158
+                                  pulmonary eosinophilia       0.00      0.00      0.00        17
+                                      pulmonary fibrosis       0.00      0.00      0.00        13
+                                  pulmonary hypertension       0.00      0.00      0.00        57
+                                          pyelonephritis       0.00      0.00      0.00       161
+                                        pyloric stenosis       0.00      0.00      0.00         1
+                                 pyogenic skin infection       0.00      0.00      0.00       167
+                                         raynaud disease       0.00      0.00      0.00         1
+                                         rectal disorder       0.00      0.00      0.00       162
+                                   restless leg syndrome       0.00      0.00      0.00        31
+                                      retinal detachment       0.00      0.00      0.00        31
+                  retinopathy due to high blood pressure       0.00      0.00      0.00         9
+                                          rhabdomyolysis       0.00      0.00      0.00         2
+                                    rheumatoid arthritis       0.00      0.00      0.00       104
+                                                 rosacea       0.00      0.00      0.00       104
+                                     rotator cuff injury       0.00      0.00      0.00         8
+                                 salivary gland disorder       0.00      0.00      0.00         2
+                                             sarcoidosis       0.00      0.00      0.00        32
+                                                 scabies       0.00      0.00      0.00        17
+                                                    scar       0.00      0.00      0.00        18
+                                           scarlet fever       0.00      0.00      0.00         7
+                                           schizophrenia       0.00      0.00      0.00       162
+                                                sciatica       0.00      0.00      0.00       104
+                                               scleritis       0.00      0.00      0.00         3
+                                             scleroderma       0.00      0.00      0.00        34
+                                               scoliosis       0.00      0.00      0.00        17
+                          seasonal allergies (hay fever)       0.00      0.00      0.00       163
+                                          sebaceous cyst       0.00      0.00      0.00       164
+                                   seborrheic dermatitis       0.00      0.00      0.00       160
+                                    seborrheic keratosis       0.00      0.00      0.00       156
+                              sensorineural hearing loss       0.00      0.00      0.00       106
+                                                  sepsis       0.00      0.00      0.00       165
+                                        septic arthritis       0.00      0.00      0.00         4
+                                shingles (herpes zoster)       0.00      0.00      0.00        49
+                                           sialoadenitis       0.00      0.00      0.00        64
+                                     sick sinus syndrome       0.00      0.00      0.00        24
+                                      sickle cell anemia       0.00      0.00      0.00        27
+                                      sickle cell crisis       0.00      0.00      0.00       162
+                                       sinus bradycardia       0.00      0.00      0.00       163
+                                        sjogren syndrome       0.00      0.00      0.00         6
+                                             skin cancer       0.00      0.00      0.00       104
+                                           skin disorder       0.00      0.00      0.00       104
+                              skin pigmentation disorder       0.00      0.00      0.00       161
+                                              skin polyp       0.00      0.00      0.00       161
+                            smoking or tobacco addiction       0.00      0.00      0.00       158
+                                           social phobia       0.00      0.00      0.00        62
+                                     soft tissue sarcoma       0.00      0.00      0.00        18
+                                   somatization disorder       0.00      0.00      0.00         4
+                                            spermatocele       0.00      0.00      0.00         4
+                                           spherocytosis       0.00      0.00      0.00         0
+                                            spina bifida       0.00      0.00      0.00         7
+                                         spinal stenosis       0.00      0.00      0.00       242
+                                  spinocerebellar ataxia       0.00      0.00      0.00         1
+                                             spondylitis       0.00      0.00      0.00        58
+                                       spondylolisthesis       0.00      0.00      0.00       103
+                                             spondylosis       0.00      0.00      0.00       243
+                                    spontaneous abortion       0.00      0.00      0.00       243
+                                        sprain or strain       0.00      0.00      0.00       243
+                               stenosis of the tear duct       0.00      0.00      0.00         5
+                                          stomach cancer       0.00      0.00      0.00        13
+                                            strep throat       0.00      0.00      0.00       242
+                                     stress incontinence       0.00      0.00      0.00        18
+                              stricture of the esophagus       0.00      0.00      0.00         6
+                                                  stroke       0.00      0.00      0.00        96
+                                                    stye       0.00      0.00      0.00       166
+                                    subacute thyroiditis       0.00      0.00      0.00         2
+                                 subarachnoid hemorrhage       0.00      0.00      0.00         9
+                              subconjunctival hemorrhage       0.00      0.00      0.00        29
+                                     subdural hemorrhage       0.00      0.00      0.00         9
+                       substance-related mental disorder       0.00      0.00      0.00        18
+      syndrome of inappropriate secretion of adh (siadh)       0.00      0.00      0.00         1
+                                                syphilis       0.00      0.00      0.00         2
+                                           syringomyelia       0.00      0.00      0.00         1
+                      systemic lupus erythematosis (sle)       0.00      0.00      0.00         9
+                                       teething syndrome       0.00      0.00      0.00        58
+                      temporary or benign blood in urine       0.00      0.00      0.00       161
+                        temporomandibular joint disorder       0.00      0.00      0.00        34
+                                              tendinitis       0.00      0.00      0.00       107
+                                        tension headache       0.00      0.00      0.00        32
+                                       testicular cancer       0.00      0.00      0.00         0
+                                     testicular disorder       0.00      0.00      0.00         3
+                                      testicular torsion       0.00      0.00      0.00         8
+                                thoracic aortic aneurysm       0.00      0.00      0.00        17
+                                thoracic outlet syndrome       0.00      0.00      0.00        10
+                                    threatened pregnancy       0.00      0.00      0.00       164
+                                        thrombocytopenia       0.00      0.00      0.00        14
+                                        thrombophlebitis       0.00      0.00      0.00        58
+                                          thyroid cancer       0.00      0.00      0.00         1
+                                         thyroid disease       0.00      0.00      0.00         1
+                                          thyroid nodule       0.00      0.00      0.00        16
+                                 tic (movement) disorder       0.00      0.00      0.00         8
+                                         tietze syndrome       0.00      0.00      0.00        34
+                               tinnitus of unknown cause       0.00      0.00      0.00        32
+                                   tonsillar hypertrophy       0.00      0.00      0.00        34
+                                             tonsillitis       0.00      0.00      0.00        57
+                                           tooth abscess       0.00      0.00      0.00       106
+                                          tooth disorder       0.00      0.00      0.00       102
+                                             torticollis       0.00      0.00      0.00        32
+                                       tourette syndrome       0.00      0.00      0.00         3
+                               toxic multinodular goiter       0.00      0.00      0.00         5
+                                           toxoplasmosis       0.00      0.00      0.00         1
+                                              tracheitis       0.00      0.00      0.00        14
+                               transient ischemic attack       0.00      0.00      0.00       105
+                                              trichiasis       0.00      0.00      0.00         2
+                                   trichomonas infection       0.00      0.00      0.00        32
+                                    trigeminal neuralgia       0.00      0.00      0.00        16
+                        trigger finger (finger disorder)       0.00      0.00      0.00         8
+                                            tuberculosis       0.00      0.00      0.00         2
+                                      tuberous sclerosis       0.00      0.00      0.00         1
+                                      ulcerative colitis       0.00      0.00      0.00        54
+                                       urethral disorder       0.00      0.00      0.00        30
+                                      urethral stricture       0.00      0.00      0.00        31
+                                         urethral valves       0.00      0.00      0.00         3
+                                              urethritis       0.00      0.00      0.00        60
+                                       urge incontinence       0.00      0.00      0.00        59
+                                 urinary tract infection       0.00      0.00      0.00       163
+                               urinary tract obstruction       0.00      0.00      0.00       106
+                                           uterine atony       0.00      0.00      0.00        39
+                                          uterine cancer       0.00      0.00      0.00         0
+                                        uterine fibroids       0.00      0.00      0.00        58
+                                                 uveitis       0.00      0.00      0.00         1
+                                            vaginal cyst       0.00      0.00      0.00       243
+                                 vaginal yeast infection       0.00      0.00      0.00        99
+                                              vaginismus       0.00      0.00      0.00         6
+                                               vaginitis       0.00      0.00      0.00       164
+                                            valley fever       0.00      0.00      0.00         1
+                             varicocele of the testicles       0.00      0.00      0.00       106
+                                          varicose veins       0.00      0.00      0.00        20
+                                              vasculitis       0.00      0.00      0.00        33
+                                    venous insufficiency       0.00      0.00      0.00        34
+                           vertebrobasilar insufficiency       0.00      0.00      0.00         1
+                                   vesicoureteral reflux       0.00      0.00      0.00         1
+                                          viral exanthem       0.00      0.00      0.00        98
+                                         viral hepatitis       0.00      0.00      0.00         4
+                                             viral warts       0.00      0.00      0.00        58
+                                  vitamin b12 deficiency       0.00      0.00      0.00         5
+                                    vitamin d deficiency       0.00      0.00      0.00         1
+                                   vitreous degeneration       0.00      0.00      0.00        34
+                                     vitreous hemorrhage       0.00      0.00      0.00         5
+                                        vocal cord polyp       0.00      0.00      0.00         4
+                                                volvulus       0.00      0.00      0.00         1
+                                  von willebrand disease       0.00      0.00      0.00         0
+                                           vulvar cancer       0.00      0.00      0.00         1
+                                         vulvar disorder       0.00      0.00      0.00         9
+                                              vulvodynia       0.00      0.00      0.00       244
+                             wernicke korsakoff syndrome       0.00      0.00      0.00         1
+                                white blood cell disease       0.00      0.00      0.00        63
+                                          whooping cough       0.00      0.00      0.00         3
+                                          wilson disease       0.00      0.00      0.00         1
+                                         yeast infection       0.00      0.00      0.00        58
+                                     zenker diverticulum       0.00      0.00      0.00         1
+
+                                                accuracy                           0.01     37921
+                                               macro avg       0.00      0.00      0.00     37921
+                                            weighted avg       0.00      0.01      0.00     37921

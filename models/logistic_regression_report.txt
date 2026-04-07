@@ -1,0 +1,733 @@
+                                                          precision    recall  f1-score   support
+
+                               abdominal aortic aneurysm       1.00      0.88      0.93         8
+                                        abdominal hernia       0.93      0.96      0.94        53
+                                         abscess of nose       0.89      0.80      0.84        30
+                                     abscess of the lung       0.00      0.00      0.00         1
+                                  abscess of the pharynx       0.77      0.82      0.79        33
+                                    acanthosis nigricans       0.00      0.00      0.00         2
+                                               acariasis       1.00      0.50      0.67         2
+                                               achalasia       0.50      0.20      0.29         5
+                                                    acne       0.65      0.67      0.66        61
+                                       actinic keratosis       0.91      0.65      0.76       162
+                                     acute bronchiolitis       0.94      0.91      0.93       241
+                                        acute bronchitis       0.85      0.70      0.77       243
+                                      acute bronchospasm       0.63      0.72      0.67       162
+                   acute fatty liver of pregnancy (aflp)       0.00      0.00      0.00         0
+                                          acute glaucoma       0.32      0.43      0.37        30
+                                     acute kidney injury       0.93      0.94      0.94       162
+                                      acute otitis media       0.70      0.93      0.80       107
+                                      acute pancreatitis       0.91      0.85      0.88       241
+              acute respiratory distress syndrome (ards)       0.78      0.83      0.81        60
+                                         acute sinusitis       0.80      0.84      0.82       166
+                                   acute stress reaction       0.82      0.93      0.87       160
+                     adhesive capsulitis of the shoulder       1.00      0.86      0.92         7
+                                     adjustment reaction       0.71      0.81      0.76        62
+                                         adrenal adenoma       0.00      0.00      0.00         2
+                                           alcohol abuse       0.82      0.97      0.89        63
+                                    alcohol intoxication       0.93      0.88      0.90        32
+                                      alcohol withdrawal       0.94      0.95      0.95       104
+                                 alcoholic liver disease       0.94      0.80      0.86        20
+                                                 allergy       0.96      0.94      0.95       161
+                                      allergy to animals       1.00      0.50      0.67         2
+                                                alopecia       0.72      0.60      0.66        35
+                                       alzheimer disease       0.94      0.88      0.91        34
+                                               amblyopia       1.00      1.00      1.00         3
+                                             amyloidosis       0.00      0.00      0.00         0
+                     amyotrophic lateral sclerosis (als)       1.00      1.00      1.00         3
+                                            anal fissure       1.00      0.68      0.81        28
+                                            anal fistula       0.00      0.00      0.00         2
+                                                  anemia       1.00      0.90      0.95        31
+                    anemia due to chronic kidney disease       1.00      0.71      0.83         7
+                                anemia due to malignancy       1.00      1.00      1.00         1
+                               anemia of chronic disease       0.00      0.00      0.00         2
+                                                  angina       0.96      0.90      0.93       165
+                                  ankylosing spondylitis       0.85      0.81      0.83        96
+                                                 anxiety       0.90      0.91      0.91       240
+                                    aortic valve disease       0.70      0.88      0.78        57
+                                                 aphakia       0.00      0.00      0.00         1
+                                          aphthous ulcer       1.00      0.63      0.77        27
+                                         aplastic anemia       1.00      1.00      1.00         6
+                                            appendicitis       0.89      0.81      0.85       162
+                                              arrhythmia       0.62      0.84      0.71        25
+                                    arthritis of the hip       0.94      0.93      0.93       242
+                                   ascending cholangitis       1.00      0.50      0.67         4
+                                       asperger syndrome       0.60      0.83      0.70        35
+                                                  asthma       0.87      0.77      0.82       163
+                                             astigmatism       0.36      0.48      0.41        31
+                                             atelectasis       1.00      0.14      0.25         7
+                                          athlete's foot       0.63      0.81      0.71        36
+                                          atonic bladder       1.00      0.50      0.67         4
+                                     atrial fibrillation       0.75      0.21      0.33        14
+                                          atrial flutter       0.72      0.67      0.69        27
+                                 atrophic skin condition       0.77      0.60      0.67        57
+                                      atrophic vaginitis       0.64      0.78      0.70        32
+                        atrophy of the corpus cavernosum       1.00      1.00      1.00         3
+         attention deficit hyperactivity disorder (adhd)       0.75      0.81      0.78        62
+                                                  autism       0.82      0.95      0.88        61
+                       autonomic nervous system disorder       1.00      0.75      0.86         4
+                                      avascular necrosis       0.00      0.00      0.00         1
+                                               balanitis       0.97      1.00      0.98        60
+                                              bell palsy       0.91      0.96      0.94       107
+                                      benign kidney cyst       0.82      0.78      0.80        18
+            benign paroxysmal positional vertical (bppv)       0.86      0.95      0.90        57
+                      benign prostatic hyperplasia (bph)       0.90      0.96      0.93       241
+                   benign vaginal discharge (leukorrhea)       0.77      0.90      0.83       105
+                                        bipolar disorder       0.54      0.75      0.63       107
+                                            birth trauma       0.00      0.00      0.00         1
+                                          bladder cancer       0.77      0.77      0.77        13
+                                        bladder disorder       0.43      0.59      0.50        61
+                                     bladder obstruction       0.85      0.71      0.77        31
+                                             blepharitis       0.77      0.73      0.75       160
+                                           blepharospasm       0.00      0.00      0.00         1
+                                             bone cancer       1.00      0.50      0.67         4
+                                           bone disorder       0.94      0.83      0.88        18
+                             bone spur of the calcaneous       0.50      0.67      0.57         3
+                                       brachial neuritis       0.89      0.93      0.91       165
+                                            brain cancer       0.85      0.79      0.81        28
+                                           breast cancer       0.00      0.00      0.00         1
+                                             breast cyst       1.00      0.50      0.67         2
+                             breast infection (mastitis)       0.93      1.00      0.96        62
+                                            broken tooth       0.94      0.94      0.94        16
+                                                  bunion       1.00      0.50      0.67         2
+                                                    burn       1.00      0.67      0.80         6
+                                                bursitis       0.94      0.96      0.95       242
+                                                  callus       0.66      0.75      0.70        64
+                               carbon monoxide poisoning       0.45      0.71      0.56         7
+                                          cardiac arrest       0.76      0.84      0.80        31
+                                          cardiomyopathy       0.75      0.87      0.81        31
+                                  carpal tunnel syndrome       0.94      0.93      0.94       164
+                                     cat scratch disease       0.00      0.00      0.00         0
+                                                cataract       0.61      0.65      0.63        97
+                                          celiac disease       0.57      0.44      0.50         9
+                          cellulitis or abscess of mouth       1.00      0.92      0.96        12
+                                 central atherosclerosis       1.00      0.50      0.67         2
+                central retinal artery or vein occlusion       0.75      0.86      0.80         7
+                                          cerebral edema       0.75      0.43      0.55         7
+                                          cerebral palsy       1.00      0.78      0.88         9
+                                         cervical cancer       1.00      1.00      1.00         6
+                                       cervical disorder       0.00      0.00      0.00         2
+                                              cervicitis       0.74      0.70      0.72        37
+                                               chalazion       0.87      0.94      0.90       105
+                                              chickenpox       0.83      0.71      0.77         7
+                                               chlamydia       0.50      0.56      0.53         9
+                                           cholecystitis       0.86      0.81      0.83       241
+                                     choledocholithiasis       0.96      0.83      0.89        58
+                                           cholesteatoma       1.00      1.00      1.00         1
+                           chondromalacia of the patella       0.42      0.71      0.53         7
+                                         chorioretinitis       1.00      0.75      0.86         4
+                                       chronic back pain       0.97      0.91      0.94       161
+                                    chronic constipation       0.90      0.83      0.86       165
+                                        chronic glaucoma       0.70      0.73      0.71       104
+chronic inflammatory demyelinating polyneuropathy (cidp)       0.00      0.00      0.00         1
+                                  chronic kidney disease       1.00      0.50      0.67         2
+                                       chronic knee pain       1.00      0.50      0.67        30
+            chronic obstructive pulmonary disease (copd)       0.60      0.77      0.68       162
+                                    chronic otitis media       0.86      0.84      0.85       104
+                                   chronic pain disorder       0.90      0.83      0.86       106
+                                    chronic pancreatitis       0.89      0.83      0.86        30
+                                 chronic rheumatic fever       0.59      0.67      0.62        15
+                                       chronic sinusitis       0.78      0.87      0.82       101
+                                               cirrhosis       0.94      0.91      0.92        33
+                         coagulation (bleeding) disorder       1.00      1.00      1.00         5
+                                               cold sore       0.94      0.94      0.94        16
+                                           colonic polyp       0.81      0.76      0.79        34
+                                       colorectal cancer       0.00      0.00      0.00         3
+                                             common cold       0.85      0.87      0.86       163
+                          complex regional pain syndrome       0.88      0.86      0.87       244
+                                              concussion       0.98      0.98      0.98       238
+                                        conduct disorder       0.87      0.87      0.87       103
+                                 conductive hearing loss       0.84      0.95      0.89        97
+                                 congenital heart defect       1.00      1.00      1.00         2
+                        congenital malformation syndrome       1.00      1.00      1.00         1
+                                          conjunctivitis       0.81      0.84      0.82       165
+                           conjunctivitis due to allergy       0.84      0.93      0.88       243
+                          conjunctivitis due to bacteria       1.00      0.44      0.62         9
+                             conjunctivitis due to virus       0.60      0.78      0.68       104
+                              connective tissue disorder       0.00      0.00      0.00         0
+                                      contact dermatitis       0.77      0.76      0.76       165
+                                     conversion disorder       1.00      1.00      1.00         1
+                                        cornea infection       0.96      0.74      0.84       163
+                                        corneal abrasion       0.45      0.61      0.51        61
+                                        corneal disorder       0.60      0.43      0.50       105
+                                coronary atherosclerosis       0.94      0.75      0.83        20
+                                     cranial nerve palsy       0.94      0.94      0.94        34
+                                           crohn disease       0.68      0.80      0.73        55
+                                                   croup       0.84      0.83      0.83       161
+                                         crushing injury       1.00      0.86      0.92         7
+                                          cryptorchidism       0.00      0.00      0.00         1
+                                        cushing syndrome       0.00      0.00      0.00         0
+                                      cyst of the eyelid       1.00      1.00      1.00         1
+                                         cystic fibrosis       0.00      0.00      0.00         2
+                                           cysticercosis       0.14      0.50      0.22         2
+                                                cystitis       0.86      0.77      0.82       244
+                                     de quervain disease       1.00      0.83      0.91        12
+                                         decubitus ulcer       1.00      0.50      0.67         2
+                              deep vein thrombosis (dvt)       0.83      0.83      0.83        18
+                               degenerative disc disease       0.62      0.83      0.71       162
+                                                delirium       0.83      0.85      0.84        92
+                                                dementia       0.57      0.89      0.70        35
+                                           dental caries       0.93      0.89      0.91       237
+                                              depression       0.87      0.52      0.65       166
+                          dermatitis due to sun exposure       0.90      0.64      0.75        59
+                                developmental disability       0.93      0.93      0.93       165
+                                   deviated nasal septum       0.88      0.96      0.92        98
+                                      diabetes insipidus       0.00      0.00      0.00         0
+                                   diabetic ketoacidosis       0.86      0.92      0.89       105
+                          diabetic peripheral neuropathy       0.98      0.93      0.96        59
+                                    diabetic retinopathy       0.37      0.56      0.45        59
+                                             diaper rash       0.96      0.98      0.97       162
+                                dislocation of the ankle       1.00      1.00      1.00         2
+                                dislocation of the elbow       1.00      0.92      0.96        13
+                               dislocation of the finger       1.00      1.00      1.00         3
+                                 dislocation of the foot       0.00      0.00      0.00         1
+                                  dislocation of the hip       0.00      0.00      0.00         1
+                                 dislocation of the knee       0.00      0.00      0.00         1
+                              dislocation of the patella       0.00      0.00      0.00         0
+                             dislocation of the shoulder       0.75      0.75      0.75         8
+                             dislocation of the vertebra       0.67      1.00      0.80         2
+                                dislocation of the wrist       1.00      1.00      1.00         2
+                                   dissociative disorder       1.00      0.40      0.57         5
+                                          diverticulitis       0.85      0.89      0.87       243
+                                          diverticulosis       0.73      0.90      0.81       104
+                                           down syndrome       1.00      0.88      0.93         8
+                                              drug abuse       0.89      0.93      0.91        94
+                               drug abuse (barbiturates)       0.38      0.43      0.40         7
+                                    drug abuse (cocaine)       0.77      0.77      0.77        43
+                            drug abuse (methamphetamine)       0.82      0.87      0.84        31
+                                    drug abuse (opioids)       0.68      0.72      0.70        97
+                        drug poisoning due to medication       0.86      0.95      0.90        19
+                                           drug reaction       0.90      0.98      0.94       162
+                                         drug withdrawal       0.77      0.89      0.83        19
+                                dry eye of unknown cause       0.85      0.41      0.55       157
+                                        dumping syndrome       0.00      0.00      0.00         1
+                                             dyshidrosis       0.67      0.40      0.50         5
+                                      dysthymic disorder       0.72      0.92      0.81        63
+                                         ear drum damage       0.94      0.84      0.88       164
+                                       ear wax impaction       0.79      0.85      0.82       106
+                                         eating disorder       0.87      0.98      0.92        60
+                                       ectopic pregnancy       0.65      0.74      0.69        35
+                                               ectropion       0.00      0.00      0.00         3
+                                                  eczema       0.84      0.72      0.78       241
+                                         edward syndrome       0.00      0.00      0.00         0
+                                               emphysema       0.00      0.00      0.00         1
+                                                 empyema       0.00      0.00      0.00         1
+                                            encephalitis       0.50      0.40      0.44         5
+                                            endocarditis       1.00      0.14      0.25         7
+                                      endometrial cancer       1.00      0.60      0.75         5
+                                 endometrial hyperplasia       1.00      1.00      1.00         3
+                                           endometriosis       0.85      0.83      0.84        53
+                                         endophthalmitis       0.86      0.86      0.86         7
+                 envenomation from spider or animal bite       0.97      0.97      0.97        60
+                                              ependymoma       0.00      0.00      0.00         1
+                                            epididymitis       0.86      0.98      0.92        64
+                                     epidural hemorrhage       0.00      0.00      0.00         0
+                                                epilepsy       1.00      0.73      0.84        11
+                                    erectile dysfunction       0.89      0.89      0.89        96
+                                     erythema multiforme       1.00      0.33      0.50         3
+                                       esophageal cancer       1.00      0.75      0.86         4
+                                             esophagitis       0.86      0.93      0.90       243
+                                        essential tremor       1.00      0.87      0.93        15
+              eustachian tube dysfunction (ear disorder)       0.88      0.98      0.92       162
+                          extrapyramidal effect of drugs       0.86      1.00      0.92         6
+                                  eye alignment disorder       0.98      0.97      0.97        58
+                                     factitious disorder       0.00      0.00      0.00         1
+                              female genitalia infection       0.89      1.00      0.94        16
+                     female infertility of unknown cause       1.00      1.00      1.00         3
+                                  fetal alcohol syndrome       0.00      0.00      0.00         1
+                                            fibroadenoma       0.89      1.00      0.94         8
+                              fibrocystic breast disease       0.00      0.00      0.00         1
+                                            fibromyalgia       0.72      0.78      0.75       101
+                                               flat feet       1.00      1.00      1.00         3
+                                                floaters       0.00      0.00      0.00         3
+                                                     flu       0.85      0.89      0.87       104
+                                          fluid overload       0.82      0.79      0.81        34
+                                       folate deficiency       1.00      1.00      1.00         3
+                                            food allergy       0.89      0.86      0.88        57
+                                 foreign body in the ear       1.00      0.50      0.67         4
+                                 foreign body in the eye       0.36      0.52      0.43        31
+              foreign body in the gastrointestinal tract       1.00      1.00      1.00         9
+                              foreign body in the throat       0.85      0.79      0.81        14
+                              foreign body in the vagina       0.00      0.00      0.00         1
+                                   fracture of the ankle       1.00      0.71      0.83         7
+                                     fracture of the arm       0.94      0.78      0.85        78
+                            fracture of the facial bones       0.97      0.98      0.97        58
+                                  fracture of the finger       0.00      0.00      0.00         2
+                                    fracture of the foot       1.00      0.67      0.80         3
+                                    fracture of the hand       0.86      0.60      0.71        20
+                                     fracture of the jaw       1.00      0.71      0.83         7
+                                     fracture of the leg       0.89      0.84      0.86       106
+                                    fracture of the neck       0.80      0.80      0.80         5
+                                 fracture of the patella       1.00      0.67      0.80         6
+                                  fracture of the pelvis       0.69      0.65      0.67        17
+                                     fracture of the rib       0.98      0.97      0.98       158
+                                fracture of the shoulder       1.00      0.82      0.90        17
+                                   fracture of the skull       1.00      0.33      0.50         3
+                                fracture of the vertebra       0.97      0.94      0.95        31
+                                        friedrich ataxia       0.00      0.00      0.00         0
+                                               frostbite       0.00      0.00      0.00         1
+                            fungal infection of the hair       0.96      0.65      0.77       243
+                            fungal infection of the skin       0.58      0.73      0.64       107
+                           galactorrhea of unknown cause       0.40      1.00      0.57         2
+                                               gallstone       0.72      0.82      0.77       162
+                                           ganglion cyst       0.97      0.98      0.98       106
+                                               gastritis       0.75      0.87      0.81       105
+                                    gastroduodenal ulcer       0.83      0.87      0.85       105
+                  gastroesophageal reflux disease (gerd)       0.82      0.90      0.86        60
+                             gastrointestinal hemorrhage       0.95      0.93      0.94       243
+                                           gastroparesis       0.44      0.47      0.45        15
+                                          genital herpes       1.00      0.88      0.93        16
+                                    gestational diabetes       1.00      0.33      0.50         3
+                                                glaucoma       0.54      0.70      0.61        63
+                               glucocorticoid deficiency       0.00      0.00      0.00         1
+                                                  goiter       1.00      1.00      1.00         4
+                                               gonorrhea       1.00      0.88      0.93         8
+                                                    gout       0.89      0.97      0.93       242
+                                     granuloma inguinale       0.00      0.00      0.00         0
+                                          graves disease       0.93      0.72      0.81        18
+                                 guillain barre syndrome       1.00      0.67      0.80         3
+                                             gum disease       0.92      0.78      0.84       161
+                                            gynecomastia       1.00      1.00      1.00        13
+                                              hammer toe       0.00      0.00      0.00         2
+                                    head and neck cancer       0.86      0.94      0.90        33
+                                             head injury       0.92      0.88      0.90        26
+                          headache after lumbar puncture       0.72      0.87      0.79        15
+                                            heart attack       0.96      0.96      0.96       162
+                                             heart block       0.91      0.87      0.89        95
+                                         heart contusion       0.00      0.00      0.00         0
+                                           heart failure       0.92      0.95      0.94       163
+                                         heat exhaustion       0.66      0.75      0.70        28
+                                              hemangioma       0.64      0.82      0.71       103
+                                            hemarthrosis       0.00      0.00      0.00         1
+                                                hematoma       1.00      0.33      0.50         3
+                                              hemiplegia       0.96      0.85      0.91        62
+                                         hemochromatosis       0.00      0.00      0.00         1
+                                        hemolytic anemia       0.00      0.00      0.00         2
+                                              hemophilia       1.00      0.50      0.67         2
+                                             hemorrhoids       0.89      0.88      0.89       164
+                                  hepatic encephalopathy       1.00      1.00      1.00         4
+                                hepatitis due to a toxin       0.97      0.88      0.92        33
+                                          herniated disk       0.70      0.78      0.74       166
+                                              herpangina       0.86      0.92      0.89        60
+                                           hiatal hernia       0.93      0.92      0.93       163
+                                hidradenitis suppurativa       1.00      0.86      0.92         7
+                                    hirschsprung disease       0.00      0.00      0.00         1
+                                               hirsutism       1.00      1.00      1.00         1
+                                          histoplasmosis       0.00      0.00      0.00         0
+                                        hormone disorder       1.00      1.00      1.00         2
+                                                     hpv       0.00      0.00      0.00         1
+                                       hydatidiform mole       1.00      0.75      0.86         4
+                               hydrocele of the testicle       0.79      0.82      0.81        28
+                                           hydrocephalus       0.92      0.86      0.89        14
+                                          hydronephrosis       0.69      0.76      0.72        33
+                                           hypercalcemia       0.00      0.00      0.00         1
+                                    hypercholesterolemia       0.00      0.00      0.00         2
+                                  hyperemesis gravidarum       0.89      0.91      0.90       163
+                                           hyperhidrosis       1.00      1.00      1.00         2
+                                            hyperkalemia       0.92      0.94      0.93       101
+                                          hyperlipidemia       0.00      0.00      0.00         0
+                                           hypernatremia       1.00      0.25      0.40         4
+                                               hyperopia       1.00      0.57      0.73         7
+                         hyperosmotic hyperketotic state       0.00      0.00      0.00         1
+                               hypertension of pregnancy       1.00      0.57      0.73         7
+                              hypertensive heart disease       0.93      0.97      0.95       161
+          hypertrophic obstructive cardiomyopathy (hocm)       0.00      0.00      0.00         1
+                                            hypocalcemia       0.00      0.00      0.00         3
+                                            hypoglycemia       0.97      0.97      0.97       243
+                                             hypokalemia       0.93      0.86      0.89        77
+                                            hyponatremia       0.79      0.85      0.82        62
+                                             hypothermia       1.00      1.00      1.00         1
+                                          hypothyroidism       1.00      0.86      0.92         7
+                                             hypovolemia       0.90      0.93      0.91        57
+                      idiopathic absence of menstruation       0.95      0.97      0.96        58
+                       idiopathic excessive menstruation       0.85      0.87      0.86       166
+                      idiopathic infrequent menstruation       0.00      0.00      0.00         2
+                    idiopathic irregular menstrual cycle       0.83      0.85      0.84       163
+                        idiopathic nonmenstrual bleeding       1.00      0.80      0.89         5
+                         idiopathic painful menstruation       0.82      0.81      0.81       161
+                                                   ileus       0.74      0.74      0.74        58
+                                                impetigo       0.81      0.90      0.85       105
+                                impulse control disorder       0.47      0.67      0.55        33
+                                             indigestion       0.88      0.74      0.80        58
+                                        induced abortion       0.78      0.81      0.79        31
+                                 infection of open wound       0.00      0.00      0.00         1
+                              infectious gastroenteritis       0.72      0.77      0.74       243
+                                        ingrown toe nail       0.94      0.95      0.94        94
+                                         inguinal hernia       0.95      0.92      0.93        75
+                                     injury of the ankle       0.96      0.88      0.92        26
+                                injury to internal organ       0.80      0.57      0.67         7
+                                   injury to the abdomen       1.00      0.67      0.80         3
+                                       injury to the arm       0.93      0.93      0.93       242
+                                      injury to the face       0.96      0.98      0.97        56
+                                    injury to the finger       0.00      0.00      0.00         1
+                                      injury to the hand       0.75      0.86      0.80        14
+                                       injury to the hip       1.00      0.50      0.67         2
+                                      injury to the knee       0.67      0.50      0.57         4
+                                       injury to the leg       0.96      0.92      0.94       241
+                                  injury to the shoulder       0.85      0.89      0.87        63
+                               injury to the spinal cord       1.00      0.50      0.67         2
+                                     injury to the trunk       0.97      0.95      0.96       161
+                                             insect bite       0.92      0.92      0.92       103
+                               interstitial lung disease       0.59      0.91      0.72        67
+                             intertrigo (skin condition)       0.12      0.25      0.16         8
+                                       intestinal cancer       1.00      1.00      1.00         3
+                                      intestinal disease       0.68      0.76      0.72        37
+                                intestinal malabsorption       0.91      0.77      0.83        13
+                                  intestinal obstruction       0.83      0.86      0.85        58
+                                intracerebral hemorrhage       0.86      0.90      0.88        93
+                                    intracranial abscess       0.00      0.00      0.00         1
+                                 intracranial hemorrhage       0.68      0.83      0.75        30
+                                         intussusception       0.00      0.00      0.00         1
+                                           iridocyclitis       0.64      0.80      0.71        60
+                                  iron deficiency anemia       0.99      0.97      0.98       106
+                                irritable bowel syndrome       0.88      0.92      0.90        65
+                                   ischemia of the bowel       0.37      0.37      0.37        19
+                                  ischemic heart disease       0.96      0.92      0.94       159
+                                itching of unknown cause       0.88      0.98      0.93        62
+                                            jaw disorder       1.00      0.91      0.95        34
+                                          joint effusion       0.87      0.95      0.91        58
+                           juvenile rheumatoid arthritis       0.67      0.67      0.67         3
+                                           kidney cancer       1.00      0.60      0.75         5
+         kidney disease due to longstanding hypertension       1.00      1.00      1.00         1
+                                          kidney failure       0.91      0.91      0.91        32
+                                            kidney stone       0.69      0.66      0.67       158
+                          knee ligament or meniscus tear       1.00      1.00      1.00        13
+                                           labyrinthitis       0.90      0.96      0.93       101
+                                     lactose intolerance       0.78      0.88      0.82         8
+                                              laryngitis       0.97      0.93      0.95       104
+                    lateral epicondylitis (tennis elbow)       0.73      0.86      0.79        35
+                                                leukemia       1.00      1.00      1.00         1
+                                      lewy body dementia       0.00      0.00      0.00         5
+                                                    lice       1.00      1.00      1.00         3
+                                          lichen simplex       0.67      0.50      0.57         4
+                                                  lipoma       0.98      0.96      0.97       103
+                                            liver cancer       0.75      0.75      0.75         4
+                                           liver disease       0.96      0.97      0.96       242
+                                                 lumbago       0.75      0.64      0.69        14
+                                             lung cancer       0.86      0.67      0.75         9
+                                          lung contusion       0.00      0.00      0.00         1
+                                            lyme disease       1.00      0.82      0.90        17
+                                           lymphadenitis       0.90      0.95      0.92        58
+                                              lymphedema       0.92      0.97      0.95        63
+                                lymphogranuloma venereum       0.00      0.00      0.00         1
+                                                lymphoma       1.00      1.00      1.00         8
+                                    macular degeneration       0.87      0.58      0.70       163
+                                    magnesium deficiency       0.00      0.00      0.00         1
+                                                 malaria       0.00      0.00      0.00         1
+                                male genitalia infection       1.00      0.88      0.93         8
+                                  malignant hypertension       0.86      0.71      0.77        17
+                                         marijuana abuse       0.89      0.68      0.77       242
+                                              mastectomy       0.00      0.00      0.00         1
+                                             mastoiditis       0.80      0.44      0.57         9
+                                                melanoma       1.00      0.90      0.95        31
+                                         meniere disease       0.90      0.88      0.89        32
+                                              meningioma       0.00      0.00      0.00         1
+                                              meningitis       0.68      0.72      0.70        32
+                                               menopause       1.00      1.00      1.00         6
+                                      metabolic disorder       1.00      0.50      0.67         2
+                                       metastatic cancer       1.00      1.00      1.00         4
+                                                migraine       0.79      0.90      0.84        41
+                                         missed abortion       0.93      0.77      0.84        52
+                                    mitral valve disease       0.88      0.84      0.86        61
+                                           mittelschmerz       0.83      0.83      0.83         6
+                                   molluscum contagiosum       0.54      0.67      0.60        63
+                                            mononeuritis       0.87      0.82      0.84       106
+                                           mononucleosis       0.90      0.88      0.89        32
+                                        moyamoya disease       0.00      0.00      0.00         0
+                                               mucositis       0.96      0.84      0.90        31
+                                        multiple myeloma       1.00      0.75      0.86         4
+                                      multiple sclerosis       0.88      0.91      0.89       165
+                                                   mumps       0.00      0.00      0.00         2
+                                            muscle spasm       0.86      0.86      0.86       104
+                                      muscular dystrophy       1.00      1.00      1.00         2
+                                       myasthenia gravis       1.00      1.00      1.00        10
+                                myelodysplastic syndrome       0.00      0.00      0.00         0
+                                               myoclonus       1.00      1.00      1.00         1
+                                                  myopia       0.74      0.74      0.74        58
+                                                myositis       0.83      0.62      0.71         8
+                                              narcolepsy       0.83      0.62      0.71        16
+                                             nasal polyp       0.86      0.73      0.79        33
+                                   necrotizing fasciitis       0.00      0.00      0.00         0
+                                       neonatal jaundice       1.00      1.00      1.00         3
+                     nerve impingement near the shoulder       0.93      0.88      0.90        32
+                                               neuralgia       0.52      0.71      0.60       106
+                                       neurofibromatosis       0.50      0.50      0.50         2
+                                 neuropathy due to drugs       0.50      0.50      0.50         2
+                                                neurosis       0.89      0.83      0.86       160
+                       nonalcoholic liver disease (nash)       1.00      0.50      0.67         4
+                           noninfectious gastroenteritis       0.77      0.63      0.69       241
+                           normal pressure hydrocephalus       0.00      0.00      0.00         1
+                                           nose disorder       0.94      0.82      0.88       244
+                                                 obesity       0.00      0.00      0.00         0
+                     obsessive compulsive disorder (ocd)       1.00      0.89      0.94        57
+                           obstructive sleep apnea (osa)       1.00      0.97      0.99       239
+                                           onychomycosis       0.68      0.92      0.78        62
+                       open wound from surgical incision       0.00      0.00      0.00         1
+                               open wound of the abdomen       0.00      0.00      0.00         0
+                                   open wound of the arm       0.00      0.00      0.00         1
+                                  open wound of the back       0.00      0.00      0.00         1
+                                   open wound of the ear       1.00      1.00      1.00         3
+                                   open wound of the eye       0.00      0.00      0.00         3
+                                open wound of the finger       0.00      0.00      0.00         1
+                                  open wound of the foot       1.00      0.80      0.89         5
+                                  open wound of the hand       0.00      0.00      0.00         1
+                                   open wound of the lip       0.00      0.00      0.00         2
+                                 open wound of the mouth       1.00      0.83      0.91         6
+                                  open wound of the neck       1.00      0.33      0.50         3
+                                  open wound of the nose       0.00      0.00      0.00         2
+                              open wound of the shoulder       0.00      0.00      0.00         0
+                                   oppositional disorder       0.94      0.87      0.91        78
+                                          optic neuritis       0.00      0.00      0.00         1
+                                        oral leukoplakia       0.00      0.00      0.00         0
+                                     oral mucosal lesion       0.79      0.98      0.88        98
+                           oral thrush (yeast infection)       0.99      0.92      0.95       106
+                                      orbital cellulitis       0.93      0.88      0.90        16
+                                 orthostatic hypotension       0.90      0.62      0.73        29
+                                          osteoarthritis       0.89      0.96      0.92       159
+                                          osteochondroma       0.79      0.94      0.86        16
+                                         osteochondrosis       0.67      0.75      0.71         8
+                                           osteomyelitis       1.00      0.80      0.89        15
+                                            osteoporosis       0.98      0.96      0.97        54
+                          otitis externa (swimmer's ear)       0.94      0.93      0.94       162
+                                            otitis media       0.88      0.75      0.81       161
+                                            otosclerosis       0.00      0.00      0.00         1
+                                          ovarian cancer       0.00      0.00      0.00         2
+                                            ovarian cyst       0.71      0.76      0.74        59
+                                         ovarian torsion       0.70      1.00      0.82         7
+                                   overflow incontinence       0.88      0.94      0.91        16
+                                 pain after an operation       0.79      0.93      0.86       161
+                        pain disorder affecting the neck       0.91      0.92      0.92        53
+                                       pancreatic cancer       0.94      1.00      0.97        17
+                                            panic attack       0.86      0.92      0.89        13
+                                          panic disorder       0.84      0.91      0.87       162
+                                       parasitic disease       1.00      1.00      1.00         5
+                                     parathyroid adenoma       0.00      0.00      0.00         2
+                                       parkinson disease       0.88      0.92      0.90        63
+                                              paronychia       0.91      0.95      0.93        55
+                 paroxysmal supraventricular tachycardia       0.93      0.71      0.80        52
+                      paroxysmal ventricular tachycardia       0.73      0.90      0.81       103
+                                          pelvic fistula       0.00      0.00      0.00         0
+                             pelvic inflammatory disease       0.87      0.84      0.85       161
+                                   pelvic organ prolapse       0.82      0.88      0.85        58
+                                               pemphigus       0.00      0.00      0.00         0
+                                            pericarditis       1.00      0.75      0.86         8
+                             peripheral arterial disease       0.95      0.90      0.92        20
+                            peripheral arterial embolism       0.80      0.89      0.84         9
+                               peripheral nerve disorder       0.88      0.93      0.90       243
+                                    perirectal infection       1.00      0.75      0.86         8
+                                             peritonitis       0.88      0.78      0.82        36
+                                   peritonsillar abscess       0.78      0.82      0.80        17
+                    persistent vomiting of unknown cause       0.80      0.71      0.75        17
+                                    personality disorder       0.55      0.63      0.58       163
+                                        peyronie disease       0.67      1.00      0.80         2
+                                             pharyngitis       0.00      0.00      0.00         2
+                                                phimosis       0.75      0.43      0.55         7
+                                          pilonidal cyst       0.92      0.97      0.94        34
+                                              pinguecula       0.00      0.00      0.00         1
+                                       pinworm infection       0.88      1.00      0.93         7
+                                       pituitary adenoma       0.25      0.50      0.33         2
+                                      pituitary disorder       1.00      0.50      0.67         2
+                                        pityriasis rosea       0.83      0.62      0.71         8
+                                         placenta previa       0.00      0.00      0.00         1
+                                     placental abruption       0.00      0.00      0.00         1
+                                       plantar fasciitis       0.94      0.94      0.94        17
+                                        pleural effusion       0.86      0.93      0.89        96
+                                          pneumoconiosis       0.00      0.00      0.00         1
+                                               pneumonia       0.92      0.68      0.78       243
+                                            pneumothorax       0.91      0.94      0.92        31
+                             poisoning due to analgesics       1.00      0.86      0.92         7
+                        poisoning due to anticonvulsants       0.50      0.50      0.50         2
+                        poisoning due to antidepressants       0.00      0.00      0.00         2
+                      poisoning due to antihypertensives       0.00      0.00      0.00         1
+                    poisoning due to antimicrobial drugs       1.00      0.71      0.83         7
+                         poisoning due to antipsychotics       0.00      0.00      0.00         0
+                        poisoning due to ethylene glycol       0.00      0.00      0.00         1
+                                    poisoning due to gas       0.69      0.64      0.67        14
+                                poisoning due to opioids       0.00      0.00      0.00         1
+                              poisoning due to sedatives       0.71      0.56      0.62         9
+                               polycystic kidney disease       1.00      0.75      0.86        24
+                      polycystic ovarian syndrome (pcos)       0.88      1.00      0.94        30
+                                       polycythemia vera       1.00      0.67      0.80         3
+                                  polymyalgia rheumatica       0.89      0.89      0.89         9
+                   post-traumatic stress disorder (ptsd)       0.38      0.59      0.47        98
+                                 postoperative infection       1.00      0.75      0.86         8
+                                   postpartum depression       0.87      0.95      0.91        61
+                                            preeclampsia       0.95      0.88      0.91        41
+                                               pregnancy       1.00      0.67      0.80         3
+                    premature atrial contractions (pacs)       0.52      0.69      0.59        16
+                               premature ovarian failure       1.00      1.00      1.00         3
+                  premature rupture of amniotic membrane       0.00      0.00      0.00         0
+               premature ventricular contractions (pvcs)       1.00      0.84      0.92        32
+                           premenstrual tension syndrome       0.88      0.88      0.88         8
+                                            presbyacusis       0.67      0.80      0.73         5
+                                              presbyopia       0.86      0.43      0.57        14
+                                                priapism       0.00      0.00      0.00         1
+                                primary immunodeficiency       1.00      0.67      0.80         3
+                                        primary insomnia       0.75      1.00      0.86        15
+                                  primary kidney disease       1.00      1.00      1.00         3
+                                problem during pregnancy       0.81      0.91      0.86       164
+                                         prostate cancer       0.87      0.62      0.72        21
+                                             prostatitis       0.88      0.89      0.89       102
+                                      protein deficiency       1.00      0.67      0.80         3
+                                pseudohypoparathyroidism       0.00      0.00      0.00         1
+                                     pseudotumor cerebri       1.00      0.33      0.50         3
+                                               psoriasis       0.74      0.81      0.77       165
+                                   psychosexual disorder       0.94      1.00      0.97        17
+                                      psychotic disorder       0.66      0.51      0.57       160
+                                               pterygium       0.47      0.47      0.47        15
+                                    pulmonary congestion       0.87      0.87      0.87        61
+                                      pulmonary embolism       0.95      0.93      0.94       158
+                                  pulmonary eosinophilia       0.88      0.88      0.88        17
+                                      pulmonary fibrosis       0.64      0.54      0.58        13
+                                  pulmonary hypertension       0.95      0.93      0.94        57
+                                          pyelonephritis       0.58      0.60      0.59       161
+                                        pyloric stenosis       0.00      0.00      0.00         1
+                                 pyogenic skin infection       0.92      0.95      0.93       167
+                                         raynaud disease       0.00      0.00      0.00         1
+                                         rectal disorder       0.93      0.87      0.90       162
+                                   restless leg syndrome       0.75      0.87      0.81        31
+                                      retinal detachment       0.41      0.52      0.46        31
+                  retinopathy due to high blood pressure       1.00      0.44      0.62         9
+                                          rhabdomyolysis       1.00      1.00      1.00         2
+                                    rheumatoid arthritis       0.97      1.00      0.99       104
+                                                 rosacea       0.70      0.82      0.76       104
+                                     rotator cuff injury       0.56      0.62      0.59         8
+                                 salivary gland disorder       0.00      0.00      0.00         2
+                                             sarcoidosis       0.82      0.97      0.89        32
+                                                 scabies       0.94      0.94      0.94        17
+                                                    scar       0.32      0.56      0.41        18
+                                           scarlet fever       0.83      0.71      0.77         7
+                                           schizophrenia       0.69      0.51      0.58       162
+                                                sciatica       0.88      0.85      0.86       104
+                                               scleritis       1.00      0.67      0.80         3
+                                             scleroderma       0.71      0.71      0.71        34
+                                               scoliosis       0.94      0.94      0.94        17
+                          seasonal allergies (hay fever)       0.97      0.91      0.94       163
+                                          sebaceous cyst       0.85      0.94      0.89       164
+                                   seborrheic dermatitis       0.88      0.86      0.87       160
+                                    seborrheic keratosis       0.52      0.44      0.47       156
+                              sensorineural hearing loss       0.83      0.83      0.83       106
+                                                  sepsis       0.88      0.98      0.92       165
+                                        septic arthritis       1.00      0.75      0.86         4
+                                shingles (herpes zoster)       0.98      0.98      0.98        49
+                                           sialoadenitis       0.92      0.92      0.92        64
+                                     sick sinus syndrome       0.41      0.50      0.45        24
+                                      sickle cell anemia       1.00      0.93      0.96        27
+                                      sickle cell crisis       0.88      0.88      0.88       162
+                                       sinus bradycardia       0.77      0.73      0.75       163
+                                        sjogren syndrome       0.50      1.00      0.67         6
+                                             skin cancer       0.56      0.54      0.55       104
+                                           skin disorder       0.33      0.50      0.40       104
+                              skin pigmentation disorder       0.49      0.42      0.45       161
+                                              skin polyp       0.46      0.47      0.46       161
+                            smoking or tobacco addiction       0.96      0.99      0.97       158
+                                           social phobia       0.71      0.58      0.64        62
+                                     soft tissue sarcoma       0.69      0.61      0.65        18
+                                   somatization disorder       1.00      1.00      1.00         4
+                                            spermatocele       0.67      0.50      0.57         4
+                                           spherocytosis       0.00      0.00      0.00         0
+                                            spina bifida       1.00      0.86      0.92         7
+                                         spinal stenosis       0.83      0.70      0.76       242
+                                  spinocerebellar ataxia       0.00      0.00      0.00         1
+                                             spondylitis       0.89      0.84      0.87        58
+                                       spondylolisthesis       0.77      0.71      0.74       103
+                                             spondylosis       0.85      0.67      0.75       243
+                                    spontaneous abortion       0.85      0.76      0.80       243
+                                        sprain or strain       0.85      0.90      0.88       243
+                               stenosis of the tear duct       1.00      0.60      0.75         5
+                                          stomach cancer       0.53      0.62      0.57        13
+                                            strep throat       0.94      0.89      0.91       242
+                                     stress incontinence       0.86      1.00      0.92        18
+                              stricture of the esophagus       1.00      0.83      0.91         6
+                                                  stroke       0.87      0.86      0.87        96
+                                                    stye       0.95      0.96      0.95       166
+                                    subacute thyroiditis       1.00      1.00      1.00         2
+                                 subarachnoid hemorrhage       0.75      0.67      0.71         9
+                              subconjunctival hemorrhage       0.95      0.72      0.82        29
+                                     subdural hemorrhage       1.00      0.78      0.88         9
+                       substance-related mental disorder       0.48      0.78      0.60        18
+      syndrome of inappropriate secretion of adh (siadh)       0.00      0.00      0.00         1
+                                                syphilis       1.00      0.50      0.67         2
+                                           syringomyelia       0.00      0.00      0.00         1
+                      systemic lupus erythematosis (sle)       0.88      0.78      0.82         9
+                                       teething syndrome       0.81      0.97      0.88        58
+                      temporary or benign blood in urine       0.82      0.65      0.73       161
+                        temporomandibular joint disorder       0.81      0.85      0.83        34
+                                              tendinitis       0.87      0.91      0.89       107
+                                        tension headache       0.94      0.91      0.92        32
+                                       testicular cancer       0.00      0.00      0.00         0
+                                     testicular disorder       1.00      0.67      0.80         3
+                                      testicular torsion       0.88      0.88      0.88         8
+                                thoracic aortic aneurysm       0.87      0.76      0.81        17
+                                thoracic outlet syndrome       0.54      0.70      0.61        10
+                                    threatened pregnancy       0.70      0.88      0.78       164
+                                        thrombocytopenia       1.00      0.93      0.96        14
+                                        thrombophlebitis       0.95      0.98      0.97        58
+                                          thyroid cancer       0.00      0.00      0.00         1
+                                         thyroid disease       0.00      0.00      0.00         1
+                                          thyroid nodule       1.00      1.00      1.00        16
+                                 tic (movement) disorder       0.89      1.00      0.94         8
+                                         tietze syndrome       0.88      0.88      0.88        34
+                               tinnitus of unknown cause       0.77      0.53      0.63        32
+                                   tonsillar hypertrophy       0.92      0.97      0.94        34
+                                             tonsillitis       0.98      0.93      0.95        57
+                                           tooth abscess       0.79      0.89      0.84       106
+                                          tooth disorder       0.73      0.89      0.81       102
+                                             torticollis       0.83      0.94      0.88        32
+                                       tourette syndrome       0.67      0.67      0.67         3
+                               toxic multinodular goiter       1.00      0.80      0.89         5
+                                           toxoplasmosis       0.00      0.00      0.00         1
+                                              tracheitis       0.67      0.86      0.75        14
+                               transient ischemic attack       0.93      0.85      0.89       105
+                                              trichiasis       0.33      1.00      0.50         2
+                                   trichomonas infection       0.90      0.88      0.89        32
+                                    trigeminal neuralgia       0.87      0.81      0.84        16
+                        trigger finger (finger disorder)       1.00      0.75      0.86         8
+                                            tuberculosis       1.00      0.50      0.67         2
+                                      tuberous sclerosis       0.00      0.00      0.00         1
+                                      ulcerative colitis       1.00      0.65      0.79        54
+                                       urethral disorder       0.81      0.97      0.88        30
+                                      urethral stricture       0.81      0.81      0.81        31
+                                         urethral valves       1.00      0.67      0.80         3
+                                              urethritis       0.83      0.90      0.86        60
+                                       urge incontinence       0.91      0.81      0.86        59
+                                 urinary tract infection       0.68      0.86      0.76       163
+                               urinary tract obstruction       0.87      0.75      0.80       106
+                                           uterine atony       1.00      0.79      0.89        39
+                                          uterine cancer       0.00      0.00      0.00         0
+                                        uterine fibroids       0.74      0.84      0.79        58
+                                                 uveitis       0.00      0.00      0.00         1
+                                            vaginal cyst       0.86      0.79      0.82       243
+                                 vaginal yeast infection       0.81      0.89      0.85        99
+                                              vaginismus       0.00      0.00      0.00         6
+                                               vaginitis       0.90      0.83      0.86       164
+                                            valley fever       1.00      1.00      1.00         1
+                             varicocele of the testicles       1.00      0.97      0.99       106
+                                          varicose veins       1.00      0.90      0.95        20
+                                              vasculitis       0.94      0.97      0.96        33
+                                    venous insufficiency       0.97      0.91      0.94        34
+                           vertebrobasilar insufficiency       0.00      0.00      0.00         1
+                                   vesicoureteral reflux       1.00      1.00      1.00         1
+                                          viral exanthem       0.83      0.90      0.86        98
+                                         viral hepatitis       1.00      1.00      1.00         4
+                                             viral warts       0.71      0.81      0.76        58
+                                  vitamin b12 deficiency       1.00      1.00      1.00         5
+                                    vitamin d deficiency       0.00      0.00      0.00         1
+                                   vitreous degeneration       0.26      0.47      0.33        34
+                                     vitreous hemorrhage       0.05      0.20      0.08         5
+                                        vocal cord polyp       1.00      0.50      0.67         4
+                                                volvulus       0.00      0.00      0.00         1
+                                  von willebrand disease       0.00      0.00      0.00         0
+                                           vulvar cancer       0.00      0.00      0.00         1
+                                         vulvar disorder       1.00      0.56      0.71         9
+                                              vulvodynia       0.87      0.89      0.88       244
+                             wernicke korsakoff syndrome       0.00      0.00      0.00         1
+                                white blood cell disease       0.81      0.94      0.87        63
+                                          whooping cough       0.00      0.00      0.00         3
+                                          wilson disease       0.00      0.00      0.00         1
+                                         yeast infection       0.92      0.98      0.95        58
+                                     zenker diverticulum       0.00      0.00      0.00         1
+
+                                                accuracy                           0.83     37921
+                                               macro avg       0.70      0.66      0.67     37921
+                                            weighted avg       0.84      0.83      0.83     37921

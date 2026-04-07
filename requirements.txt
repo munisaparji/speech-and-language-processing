@@ -1,0 +1,12 @@
+flask==3.0.3
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+joblib==1.4.2
+sentence-transformers==3.0.1
+torch>=2.2.0
+transformers==4.44.2
+tqdm==4.66.5
+matplotlib==3.9.2
+seaborn==0.13.2
+tensorflow>=2.16.0
